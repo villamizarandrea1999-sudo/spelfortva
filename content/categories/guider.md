@@ -8,4 +8,4 @@ Guiderna är gjorda för att hjälpa er att välja. I stället för långa produ
 
 Den bästa platsen att börja är [Spel för två – 20 bästa spelen för två spelare](/spel-for-tva/), som täcker allt från snabba kortspel till långa äventyr på konsol. Letar ni efter en present inför jul, se våra [julklappstips med spel för två](/julklapp-spel-for-tva/), sorterade efter storlek på presenten och vem den passar för.
 
-Vill ni gå djupare inom ett område, läs om [brädspel för två vuxna](/sallskapsspel-for-tva/) eller de [bästa co-op-spelen till PS5](/co-op-spel-ps5/).
+Vill ni gå djupare inom ett område, läs om [sällskapsspel för två](/sallskapsspel-for-tva/) eller de [bästa co-op-spelen till PS5](/co-op-spel-ps5/).

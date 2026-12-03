@@ -4,10 +4,12 @@ description: 20 bästa spelen för två: brädspel, kortspel, konsol och mobil. 
 date: 2026-11-14
 category: guider
 image: 1585504198199-20277593b94f
+crumb: Spel för två
+updated: 2026-12-02
 ---
 Letar ni efter **spel för två**? Det korta svaret: vill ni ha ett strategispel till köksbordet, välj **7 Wonders Duel**. Vill ni ha något lugnt och snabbt som alla kan lära sig, välj **Patchwork**. Och vill ni spela tillsammans på konsol finns det inget bättre än **It Takes Two** och **Split Fiction** – två äventyr som bara går att spela med två.
 
-Nedan hittar ni alla 20 spel, uppdelade efter var ni vill spela: vid bordet, i soffan eller i mobilen. För varje spel anger vi antal spelare, speltid och ålder, vem spelet passar för och vårt omdöme, så att ni slipper chansa i butiken. Längst ner finns råd om hur ni väljer och svar på de vanligaste frågorna. Letar ni efter en present? Se våra [julklappstips med spel för två](/julklapp-spel-for-tva/).
+Nedan hittar ni alla 20 spel för två personer, uppdelade efter var ni vill spela: vid bordet, i soffan eller i mobilen. För varje spel anger vi antal spelare, speltid och ålder, vem spelet passar för och vårt omdöme, så att ni slipper chansa i butiken. Längst ner finns råd om hur ni väljer och svar på de vanligaste frågorna. Letar ni efter en present? Se våra [julklappstips med spel för två](/julklapp-spel-for-tva/).
 
 ## Snabbguide: våra favoriter
 
@@ -23,6 +25,33 @@ Har ni bråttom? Här är vårt bästa val beroende på vad ni är ute efter.
 | Ett äventyr på konsol | It Takes Two eller Split Fiction |
 | Kaos och skratt i soffan | Overcooked! All You Can Eat |
 | Något att spela på distans | Wordfeud eller Quizkampen |
+
+## Alla 20 spel för två i en tabell
+
+Jämför antal spelare, speltid och ålder innan ni läser vidare om varje spel.
+
+| Spel | Spelare | Speltid | Ålder |
+|---|---|---|---|
+| 1. 7 Wonders Duel | 2 | 30 min | 10+ |
+| 2. Patchwork | 2 | 15–30 min | 8+ |
+| 3. Jaipur | 2 | 30 min | 12+ |
+| 4. Codenames Duet | 2 eller fler | 15 min | 11+ |
+| 5. Sky Team | 2 | 15 min | 12+ |
+| 6. Hive | 2 | 20 min | 9+ |
+| 7. Lost Cities | 2 | 30 min | 10+ |
+| 8. The Fox in the Forest | 2 | 30 min | 10+ |
+| 9. Splendor Duel | 2 | 30 min | 10+ |
+| 10. Azul | 2–4 | 30–45 min | 8+ |
+| 11. Kingdomino | 2–4 | 15 min | 8+ |
+| 12. Carcassonne | 2–5 | 35 min | 7+ |
+| 13. It Takes Two | 2 (krävs) | Lång kampanj | PEGI 12 |
+| 14. Split Fiction | 2 (krävs) | Lång kampanj | PEGI 16 |
+| 15. Overcooked! All You Can Eat | 1–4 | Korta banor | PEGI 3 |
+| 16. Stardew Valley | 1–4 | Obegränsad | PEGI 12 |
+| 17. Portal 2 | 2 (co-op-kampanjen) | Kampanj | PEGI 12 |
+| 18. Mario Kart 8 Deluxe | 1–4 på samma skärm | Några minuter per race | PEGI 3 |
+| 19. Wordfeud | 2 | I er egen takt | – |
+| 20. Quizkampen | 2 | Några minuter per omgång | – |
 
 ## Brädspel och kortspel – bästa spel för två vid bordet
 
@@ -222,6 +251,7 @@ Split Fiction kommer från samma studio, Hazelight, och släpptes 2025. Två fö
 namn: Split Fiction
 spelare: 2 (krävs)
 speltid: Lång kampanj
+alder: PEGI 16
 passar: Er som har spelat It Takes Two och vill ha mer – eller gillar sci-fi och fantasy.
 omdome: Ännu mer varierat än föregångaren. Lika självklart för två.
 lank: TODO
@@ -325,7 +355,7 @@ Vill ni spela spel för två gratis, direkt i webbläsaren eller mobilen? Det fi
 
 Gratisspelen är ett bra sätt att testa vad ni gillar. Hittar ni en favorit kan det vara värt att köpa den fysiska versionen till köksbordet.
 
-## Så väljer ni rätt spel för två
+## Så väljer ni rätt spel för två personer
 
 Det finns inget spel som är bäst för alla. Här är frågorna vi tycker att ni ska ställa er innan ni köper.
 
@@ -363,7 +393,7 @@ Samarbetsspel fungerar ofta bäst för par: Codenames Duet, Sky Team och It Take
 
 Ja. Wordfeud och Quizkampen är gratis att ladda ner, och på Board Game Arena kan ni spela många brädspel gratis i webbläsaren. Och med en vanlig kortlek kan ni spela klassiska [kortspel för två](/kortspel-for-tva/), som Gin rummy och Stress.
 
-### Vilka brädspel för två är lättast att lära sig?
+### Vilka spel för 2 är lättast att lära sig?
 
 Patchwork, Kingdomino och Lost Cities går alla att lära sig på några minuter, och fungerar ändå bra även när ni har spelat dem många gånger.
 
@@ -371,4 +401,4 @@ Patchwork, Kingdomino och Lost Cities går alla att lära sig på några minuter
 
 Ja. Båda går att spela på samma skärm eller online, och tack vare Friend's Pass räcker det att en av er äger spelet.
 
-Hittade ni något ni gillar? Läs gärna vidare i våra guider till [brädspel för två vuxna](/sallskapsspel-for-tva/) och [co-op-spel till PS5](/co-op-spel-ps5/).
+Hittade ni något ni gillar? Läs gärna vidare i våra guider till [sällskapsspel för två](/sallskapsspel-for-tva/) och [co-op-spel till PS5](/co-op-spel-ps5/).

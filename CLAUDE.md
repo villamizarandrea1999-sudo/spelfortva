@@ -32,7 +32,8 @@ from Swedish game shops.
 - Sänka skepp (/sanka-skepp/): vanilla JS game. Engine + AI are DOM-free (testable in Node via
   `module.exports`). GA events (game_start, game_end, share_click) fire only if `window.gtag` exists
   AND `window.spftAnalyticsConsent === true` – set that from a future cookie banner.
-- Sidebar "Populära guider" = `POPULAR` list in build.py.
+- Sidebar "Populära guider" = `POPULAR` list in build.py; link text = each article's `crumb` (keep it equal to its main keyword).
+  The julklapp guide is added there and on the homepage 1 Nov–24 Dec (`jul_season()`).
 - Empty categories are hidden from the menu, sidebar and sitemap (page exists, noindex).
 - GA4: set `SITE["ga_id"]` in build.py; while it is `G-XXXXXXX` no tag is loaded.
 - `python build.py` → `dist/`. Pushing to main triggers GitHub Actions (build + deploy).
@@ -57,8 +58,14 @@ par: För par · guider: Guider · nyheter: Nyheter
   articles. Never link to articles that don't exist yet.
 - No casino, betting, loans or adult content – ever.
 
+## One keyword per URL (Search Console review, 2 Dec 2026)
+- Homepage: brand/magazine only. Never target "spel för två" in its title, H1 or meta.
+- /spel-for-tva/: spel för två, spel för två personer, spel för 2.
+- /sallskapsspel-for-tva/: sällskapsspel för två. Link to it with that anchor.
+- /stress-kortspel/: stress regler. /sanka-skepp/: sänka skepp + spelplan skriva ut/mall/på papper (PDF in static/img).
+
 ## Article plan
-Done: /spel-for-tva/ (main guide) · /sallskapsspel-for-tva/ (retargeted to "brädspel för två vuxna";
+Done: /spel-for-tva/ (main guide) · /sallskapsspel-for-tva/ ("sällskapsspel för två", secondary "brädspel för två vuxna";
 must NOT reuse games from the main guide) · /co-op-spel-ps5/ (12 games) · /julklapp-spel-for-tva/ · /kortspel-for-tva/ (7 classics with rules + 6 modern card games).
 Full briefs for the next articles: `docs/briefs.md`.
 

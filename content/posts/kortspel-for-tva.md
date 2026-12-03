@@ -4,6 +4,8 @@ description: Kortspel för två: 9 klassiker med vanlig kortlek och 6 moderna ko
 date: 2026-11-18
 category: bradspel
 image: 1503482618211-c70b46ede8b0
+crumb: Kortspel för två
+updated: 2026-12-02
 ---
 Letar ni efter **kortspel för två**? Det bästa är att ni inte behöver köpa något alls: med en vanlig kortlek kan ni spela **Gin rummy**, **Chicago** och **Stress** redan i kväll. Vill ni ha något nytt finns det dessutom moderna kortspel som är gjorda just för två spelare – små lådor som får plats i fickan men räcker för hundratals partier.
 
@@ -111,7 +113,7 @@ Stress är raka motsatsen till Gin rummy: här finns inga turer, ni spelar samti
 
 ![Uppställning i Stress: fyra uppvända kort per spelare och två högar i mitten](/img/stress-uppstallning.svg)
 
-Alla regler, en exempelrunda och tips för att vinna hittar du i vår guide [Stress kortspel – regler för två](/stress-kortspel/).
+Alla regler, en exempelrunda och tips för att vinna hittar du i vår guide [Stress regler](/stress-kortspel/).
 
 **Passar för:** Syskon, kompisar och alla som vill ha fart. Bra för barn som kan siffrorna.
 
@@ -175,9 +177,25 @@ Krig är det enklaste kortspelet för två. Det kräver ingen strategi alls – 
 
 **Passar för:** Små barn och den som bara vill fördriva tiden.
 
+## Kortspel med 2 kortlekar för två spelare
+
+Har ni två vanliga kortlekar hemma kan ni blanda ihop dem och spela större spel. Två klassiker som fungerar för två är Mulle och Canasta.
+
+### Mulle
+
+Mulle är en släkting till Kasino och spelas med två kortlekar, alltså 104 kort. Precis som i Kasino tar ni kort från bordet med kort från handen. Det speciella är själva **mullen**: eftersom varje kort finns i två exemplar får ni extra poäng när ni tar ett kort med dess exakta tvilling, till exempel hjärter sju med hjärter sju. Poängen varierar mellan olika regelvarianter, så kom överens innan ni börjar.
+
+**Passar för:** Er som redan kan Kasino och vill ha mer att hålla reda på.
+
+### Canasta
+
+I Canasta använder ni två kortlekar och fyra jokrar, totalt 108 kort. Målet är att samla kort av samma valör, och sju eller fler kallas en *canasta*. Jokrar och tvåor är vilda kort. När ni bara är två får ni 15 kort var, drar två kort per tur och slänger ett. För att gå ut behöver ni två canastor, och ni spelar flera givar tills någon når 5 000 poäng.
+
+**Passar för:** Två spelare som vill ha ett långt kortspel för en hel kväll.
+
 ## Moderna kortspel för två – att köpa
 
-Vill ni ha något mer än den vanliga kortleken finns det moderna kortspel som är gjorda just för två spelare. De är små, ofta billiga och har regler som är lätta att lära sig men svåra att bemästra. Fler kortbaserade spel – som Star Realms och Radlands – hittar ni i vår guide [Brädspel för två vuxna](/sallskapsspel-for-tva/).
+Vill ni ha något mer än den vanliga kortleken finns det moderna kortspel som är gjorda just för två spelare. De är små, ofta billiga och har regler som är lätta att lära sig men svåra att bemästra. Fler kortbaserade spel – som Star Realms och Radlands – hittar ni i vår guide [Sällskapsspel för två](/sallskapsspel-for-tva/).
 
 ### 10. Jaipur – handel och kameler
 

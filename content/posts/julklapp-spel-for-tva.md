@@ -4,6 +4,8 @@ description: Julklappstips 2026: 15 spel för två som present till par, vänner
 date: 2026-11-14
 category: guider
 image: 1547638375-ebf04735d792
+crumb: Julklappstips: spel för två
+updated: 2026-12-02
 ---
 Letar du efter **julklappstips** – en **present till ett par**, din partner, en vän eller ett syskon? Ett **spel för två** är en julklapp som blir bättre ju mer den används, och den ger något att göra tillsammans under juledagarna. Här är femton spel vi tror passar som julklapp – och vill du jämföra fler, se vår stora guide [Spel för två – 20 bästa spelen för två spelare](/spel-for-tva/).
 
@@ -218,6 +220,7 @@ Från samma studio som It Takes Two. Två författare fastnar i sina egna berät
 :::spel
 namn: Split Fiction
 spelare: 2 (krävs)
+alder: PEGI 16
 delad: Ja
 online: Ja
 friendspass: Ja
@@ -240,6 +243,24 @@ passar: Syskon, familjer och vänner som gillar kaos.
 omdome: Det roligaste soffspelet att spela ihop under jullovet.
 lank: TODO
 :::
+
+## Billiga sällskapsspel som julklapp
+
+En bra julklapp behöver inte vara en stor låda. Vill du hålla nere kostnaden är de små spelen överst på listan det bästa stället att börja:
+
+- **Välj ett kortspel i liten låda.** Jaipur, Lost Cities och The Fox in the Forest kostar oftast mindre än stora brädspel, men räcker för många kvällar.
+- **Ge en vanlig kortlek och ett nytt spel att lära sig.** Skriv ut reglerna till [Stress](/stress-kortspel/) eller välj en klassiker i vår guide till [kortspel för två](/kortspel-for-tva/).
+- **Gör presenten själv.** Skriv ut vår gratis [spelplan till Sänka skepp](/sanka-skepp/#sanka-skepp-spelplan-att-skriva-ut-pdf), lägg till två pennor och slå in.
+- **Titta efter begagnat.** Sällskapsspel håller länge. Kontrollera bara att alla delar finns med.
+
+## Sällskapsspel på rea – så vet du att priset är bra
+
+Många butiker har kampanjer före jul och mellandagsrea efteråt. Så undviker du att betala för mycket:
+
+- **Kolla 30-dagarspriset.** När en butik skyltar med sänkt pris ska den också visa det lägsta priset under de senaste 30 dagarna. Jämför med det, inte med "ordinarie pris".
+- **Jämför flera butiker.** Samma spel kan kosta olika mycket. Räkna med frakten.
+- **Kontrollera språket.** Till spel med mycket text, som Codenames Duet, är det viktigt att få rätt utgåva.
+- **Vänta bara om julklappen kan vänta.** Ett spel till dig själv kan du köpa på mellandagsrean. Till julafton är det säkrare att köpa nu.
 
 ## Så väljer du rätt julklapp
 
@@ -269,4 +290,4 @@ Kingdomino och Overcooked! All You Can Eat är lätta att lära sig och fungerar
 
 Ja: Sky Team, Codenames Duet, It Takes Two och Split Fiction. Där vinner eller förlorar ni tillsammans.
 
-Vill du hitta fler spel? Läs om [brädspel för två vuxna](/sallskapsspel-for-tva/) och de [bästa co-op-spelen till PS5](/co-op-spel-ps5/).
+Vill du hitta fler spel? Läs om [sällskapsspel för två](/sallskapsspel-for-tva/) och de [bästa co-op-spelen till PS5](/co-op-spel-ps5/).

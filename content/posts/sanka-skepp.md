@@ -1,18 +1,38 @@
 ---
-title: Sänka skepp – spela gratis online för 2 spelare + regler
+title: Sänka skepp – spela gratis & skriv ut spelplan (PDF)
 h1: Sänka skepp – spela gratis för två
 crumb: Sänka skepp
-description: Spela Sänka skepp gratis – mot en vän på samma enhet eller mot datorn. Inga nedladdningar. Lär dig reglerna och vinnande strategier.
+description: Spela Sänka skepp gratis online mot en vän eller datorn, eller skriv ut spelplanen som PDF. Med regler steg för steg och tips för att vinna.
 date: 2026-11-18
 category: guider
 game: sanka-skepp
 image: /img/sanka-skepp.png
 hero: /img/sanka-skepp.svg
 hero_alt: Illustration av två spelbräden i Sänka skepp med skepp, träffar och missar
+updated: 2026-12-02
+howto: Hur spelar man Sänka skepp?
 ---
 **Sänka skepp** är det klassiska gissningsspelet för två där ni gömmer var sin flotta på ett rutnät och turas om att skjuta på varandras skepp. Den som först sänker hela motståndarens flotta vinner. Här ovanför kan ni spela Sänka skepp gratis direkt i webbläsaren – mot en vän på samma mobil eller dator, eller mot datorn i tre svårighetsgrader.
 
-Nedan går vi igenom reglerna, några varianter ni kan prova och sju tips som gör att ni vinner oftare. Och har ni ingen skärm till hands fungerar spelet lika bra med papper och penna.
+Nedan går vi igenom reglerna, några varianter ni kan prova och sju tips som gör att ni vinner oftare. Vill ni hellre spela på papper? [Skriv ut spelplanen som PDF](/img/sanka-skepp-spelplan.pdf) – den är gratis.
+
+## Hur spelar man Sänka skepp?
+
+Sänka skepp spelas av två personer som försöker hitta och sänka varandras dolda skepp. Så här går det till:
+
+1. Båda placerar fem skepp i hemlighet på en spelplan med 10 × 10 rutor.
+2. Turas om att skjuta genom att säga en ruta, till exempel "D4".
+3. Motståndaren svarar "träff", "miss" eller "sänkt".
+4. Markera skottet på din spelplan, så att du inte skjuter på samma ruta igen.
+5. Den som först sänker alla motståndarens skepp vinner.
+
+## Sänka skepp spelplan att skriva ut (PDF)
+
+Här är en färdig mall till Sänka skepp på papper. Filen har två A4-sidor, en till varje spelare, med rutnät för den egna flottan och för motståndarens hav. Skeppen att rita in finns bredvid.
+
+<p><a class="btn-play" href="/img/sanka-skepp-spelplan.pdf">Skriv ut spelplanen (PDF)</a></p>
+
+<figure><a href="/img/sanka-skepp-spelplan.pdf"><img src="/img/sanka-skepp-spelplan.png" width="794" height="1119" loading="lazy" alt="Sänka skepp spelplan att skriva ut: två rutnät med 10 × 10 rutor och en lista över skeppen"></a><figcaption>Spelplanen till Sänka skepp. Skriv ut båda sidorna och ta en var.</figcaption></figure>
 
 ## Så spelar ni Sänka skepp på sajten
 
@@ -85,18 +105,18 @@ Sänka skepp är delvis tur, men en bra strategi gör stor skillnad. Här är v�
 
 ## Spela Sänka skepp med papper och penna
 
-Sänka skepp fungerar utmärkt som papper-och-penna-spel, och ni behöver inget mer än rutat papper och en penna var. Så här gör ni:
+Har ni ingen skrivare? Då räcker det med rutat papper och en penna var. Så här gör ni:
 
 1. Rita två rutnät med 10 × 10 rutor var. Skriv bokstäverna A–J ovanför kolumnerna och siffrorna 1–10 till vänster om raderna.
 2. Det ena rutnätet är **er egen flotta**. Rita in era fem skepp där.
 3. Det andra rutnätet är **motståndarens hav**. Där markerar ni era egna skott: ✕ för miss och en ifylld ring för träff.
 4. Sätt er mitt emot varandra och ställ gärna upp en bok eller pärm mellan er så att ingen kan kika.
 
-Ett mattehäfte med rutat papper fungerar perfekt. Vill ni spela många gånger kan ni rita upp ett tomt formulär en gång och kopiera eller skriva ut det.
+Ett mattehäfte med rutat papper fungerar perfekt.
 
 ## Fler spel för två
 
-Gillar ni Sänka skepp finns det mycket mer att upptäcka. I vår stora guide till [spel för två](/spel-for-tva/) har vi samlat 20 favoriter – från brädspel till konsolspel. Vill ni spela kort hittar ni klassiker och moderna favoriter i guiden [kortspel för två](/kortspel-for-tva/), och för er som vill ha mer strategi finns [brädspel för två vuxna](/sallskapsspel-for-tva/).
+Gillar ni Sänka skepp finns det mycket mer att upptäcka. I vår stora guide till [spel för två](/spel-for-tva/) har vi samlat 20 favoriter – från brädspel till konsolspel. Vill ni spela kort hittar ni klassiker och moderna favoriter i guiden [kortspel för två](/kortspel-for-tva/), och för er som vill ha mer strategi finns [sällskapsspel för två](/sallskapsspel-for-tva/). Letar ni efter en present? Se våra [julklappstips med spel för två](/julklapp-spel-for-tva/).
 
 ## Vanliga frågor om Sänka skepp
 

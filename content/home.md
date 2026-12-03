@@ -1,14 +1,18 @@
 ---
-title: Om Spel för två
-description: Guider till de bästa spelen för två spelare.
+title: Om magasinet
+description: Svenskt spelmagasin för par, vänner och syskon.
 date: 2026-11-14
+updated: 2026-12-02
 ---
-Letar ni efter något att spela, bara ni två? Här samlar vi guider till de bästa **spelen för två spelare** – brädspel och kortspel för köksbordet, co-op-spel för soffan och appar ni kan spela var ni än är.
+Butikerna visar hundratals spel, men berättar sällan vilket som passar just er. Det är där vi kommer in. Vi jämför spelen, skriver ut hur lång tid de tar och vilken ålder de passar för – och säger rakt ut vem som hellre ska välja något annat.
 
-Butikerna visar hundratals spel, men berättar sällan vilket som passar just er. Det är där vi kommer in. Vi jämför spelen, skriver ut hur många som kan spela, hur lång tid det tar och vilken ålder spelet passar för – och säger rakt ut vem spelet passar för och vem som hellre ska välja något annat.
+**Börja här:**
 
-Börja med vår stora guide **[Spel för två – 20 bästa spelen för två spelare](/spel-for-tva/)**. Där hittar ni allt från snabba kortspel på en kvart till långa äventyr på konsol, med en snabbguide överst om ni har bråttom.
+- [Spel för två](/spel-for-tva/) – våra 20 favoriter vid bordet, i soffan och i mobilen.
+- [Sällskapsspel för två](/sallskapsspel-for-tva/) – brädspel för vuxna som vill ha mer strategi.
+- [Kortspel för två](/kortspel-for-tva/) – klassiker med vanlig kortlek och moderna kortspel.
+- [Co-op-spel till PS5](/co-op-spel-ps5/) – spela tillsammans på samma skärm.
 
-Vill ni gå djupare? Läs [Sällskapsspel för två](/sallskapsspel-for-tva/) om ni letar efter brädspel för par och vänner, eller [Bästa co-op-spelen till PS5](/co-op-spel-ps5/) om ni vill spela tillsammans i soffan.
+**Spela och lär er:** spela [Sänka skepp](/sanka-skepp/) gratis i webbläsaren eller skriv ut spelplanen, och läs [reglerna till Stress](/stress-kortspel/) innan ni tar fram kortleken.
 
-Vi lägger löpande till nya guider och recensioner. Har ni ett spel ni tycker att vi borde skriva om? [Hör av er](/kontakt/) – vi läser allt.
+Vi lägger löpande till nya guider. Har ni ett spel ni tycker att vi borde skriva om? [Hör av er](/kontakt/) – vi läser allt.

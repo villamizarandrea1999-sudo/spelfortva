@@ -1,16 +1,17 @@
 ---
-title: Brädspel för två vuxna – 12 sällskapsspel för par och vänner
-description: De bästa brädspelen för två vuxna – strategi, snabba fillers och moderna klassiker. Med speltid, svårighetsgrad och vem varje spel passar för.
+title: Sällskapsspel för två – 12 bästa spelen för vuxna
+description: Bästa sällskapsspelen för två: 12 brädspel och kortspel för vuxna, med speltid, ålder, svårighetsgrad och vem varje spel passar för.
 date: 2026-11-13
-updated: 2026-11-14
+updated: 2026-12-02
 category: bradspel
 image: 1677188010559-0667a1ed33a0
+crumb: Sällskapsspel för två
 ---
-Letar ni efter **brädspel för två vuxna**? Här är tolv sällskapsspel för två som är gjorda för er som vill ha lite mer att bita i: djupa strategispel för en lång kväll, snabba fillers när ni bara har en halvtimme och moderna klassiker som fungerar lika bra med två som med fler.
+Letar ni efter **sällskapsspel för två**? Här är de tolv bästa brädspelen för två vuxna som vill ha lite mer att bita i: djupa strategispel för en lång kväll, snabba fillers när ni bara har en halvtimme och moderna klassiker som fungerar lika bra med två som med fler.
 
 Vi har medvetet valt andra spel än i vår stora guide [Spel för två – 20 bästa spelen för två spelare](/spel-for-tva/). Där hittar ni de självklara favoriterna som 7 Wonders Duel, Patchwork och Jaipur. Den här listan är nästa steg – för er som redan har spelat dem och vill ha mer.
 
-## Snabbguide
+## Bästa sällskapsspelen för två – snabbguide
 
 | Om ni vill ha … | Välj |
 |---|---|
@@ -214,7 +215,7 @@ omdome: En klassiker inom samarbetsspel. Spännande och lagom svårt.
 lank: TODO
 :::
 
-## Så väljer ni rätt brädspel för två
+## Så väljer ni rätt sällskapsspel för två
 
 **Hur mycket tid har ni?** En vardagskväll räcker till Onitama, Star Realms eller Schotten Totten. Har ni en hel kväll är Twilight Struggle eller The Castles of Burgundy mer givande.
 
@@ -224,9 +225,9 @@ lank: TODO
 
 **Tema eller abstrakt?** Gillar ni historia passar Twilight Struggle och Watergate. Föredrar ni rena tankespel, välj Onitama.
 
-## Vanliga frågor om brädspel för två vuxna
+## Vanliga frågor om sällskapsspel för två
 
-### Vilket är det bästa brädspelet för två vuxna?
+### Vilket är det bästa sällskapsspelet för två?
 
 Om ni vill ha ett stort strategispel är Twilight Struggle svårt att slå. Vill ni ha något kortare är Targi och The Castles of Burgundy utmärkta val.
 

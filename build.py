@@ -13,7 +13,7 @@ SITE = {
     # Namngiven skribent: fyll i när ni har en riktig person, t.ex.
     # {"name": "För Efternamn", "bio": "Kort bio …", "url": "/om-oss/"}. Så länge det är None används redaktionen.
     "author": None,
-    "home_description": "Magasin om spel för två spelare: guider, regler och gratis spel online – brädspel, kortspel, konsol och mobil för par, vänner och familj.",
+    "home_description": "Svenskt spelmagasin för par, vänner och syskon: köpguider, spelregler och gratis spel online – brädspel, kortspel och co-op till konsol.",
     "lang": "sv-SE",       # svenska, riktad mot Sverige
     "country": "SE",
     # Google Analytics 4: byt ut mot ert riktiga mät-ID. Så länge det står XXXXXXX laddas ingen spårning.
@@ -125,6 +125,7 @@ def parse(path):
     meta["category"] = meta.get("category", "nyheter")
     meta["sponsored"] = meta.get("sponsored", "false").lower() == "true"
     meta["image"] = meta.get("image", "")
+    body = re.sub(r"<!--.*?-->", "", body, flags=re.S)  # interna anteckningar publiceras inte
     body = GAME_RE.sub(lambda mm: game_box(mm, meta["slug"]), body)
     md = markdown.Markdown(extensions=["extra", "toc"], extension_configs={"toc": {"slugify": slugify}})
     body_html = md.convert(body)
@@ -229,9 +230,10 @@ def page(title, description, path, content, extra_head="", compact=False):
 </main>
 <footer class="foot">
   <div class="wrap foot-inner">
-    <div>{logo("logo small")}
+    <div><span class="logo small">{LOGO_ICON}<span>Spel för två</span></span>
     <p>{SITE['tagline']}</p></div>
     <div class="foot-links">
+      <a href="/spel-for-tva/">Spel för två</a><a href="/sallskapsspel-for-tva/">Sällskapsspel för två</a>
       <a href="/om-oss/">Om oss</a><a href="/skriv-for-oss/">Skriv för oss</a>
       <a href="/kontakt/">Kontakt</a><a href="/integritetspolicy/">Integritetspolicy</a>
       <a href="/rss.xml">RSS</a>
@@ -288,12 +290,20 @@ def card(p, kind="grid"):
 </a></article>"""
 
 
-POPULAR = ["spel-for-tva", "sanka-skepp", "kortspel-for-tva"]  # handplockade guider i sidopanelen
+# Handplockade guider i sidopanelen (länktext = crumb, alltså sidans huvudsökord)
+POPULAR = ["spel-for-tva", "sallskapsspel-for-tva", "kortspel-for-tva", "co-op-spel-ps5", "sanka-skepp", "stress-kortspel"]
+JUL_SLUG = "julklapp-spel-for-tva"
+
+
+def jul_season():
+    """1 november–24 december: julguiden lyfts fram på startsidan och i sidopanelen."""
+    n = datetime.now()
+    return n.month == 11 or (n.month == 12 and n.day <= 24)
 
 
 def sidebar(posts, current=None):
     by_slug = {q["slug"]: q for q in posts}
-    popular = [by_slug[s] for s in POPULAR if s in by_slug and by_slug[s] is not current]
+    popular = [by_slug[s] for s in ([JUL_SLUG] if jul_season() else []) + POPULAR if s in by_slug and by_slug[s] is not current]
     pop_list = "".join(f'<li><a href="/{q["slug"]}/">{esc(q.get("crumb") or q["title"])}</a></li>' for q in popular)
     popular_html = f'<div class="widget"><h2 class="widget-title">Populära guider</h2><ul class="cat-list">{pop_list}</ul></div>' if popular else ""
     latest = [q for q in posts if q is not current][:5]
@@ -526,7 +536,10 @@ def build():
   <div><p class="play-kicker">Spela direkt – gratis</p><h2>{esc(game_post.get('h1') or game_post['title'])}</h2>
   <p>Utmana en vän på samma mobil eller spela mot datorn. Ingen nedladdning, ingen inloggning.</p>
   <a class="btn-play" href="/{game_post['slug']}/">Spela Sänka skepp</a></div></section>"""
-    home = f"""<h1 class="sr-only">{SITE['name']} – magasinet om brädspel, kortspel och co-op</h1>
+    jul = next((p for p in posts if p["slug"] == JUL_SLUG), None)
+    season = f'<p class="season-strip"><a href="/{JUL_SLUG}/">{esc(jul["title"])}</a></p>' if jul and jul_season() else ""
+    home = f"""<h1 class="sr-only">Magasinet om brädspel, kortspel och co-op</h1>
+{season}
 <section class="featured">{card(featured, "feature") if featured else ""}</section>
 {play}
 {'<section>' + section_head("Senaste artiklar") + '<div class="grid grid-3">' + "".join(card(p) for p in rest[:12]) + '</div></section>' if rest else ''}
@@ -544,7 +557,7 @@ def build():
              "knowsLanguage": SITE["lang"]},
         ],
     }, ensure_ascii=False)
-    write("/", page(f"{SITE['name']} – magasinet om brädspel, kortspel och co-op", SITE["home_description"], "/", home,
+    write("/", page("Spelfortva.com – magasinet om brädspel, kortspel och co-op", SITE["home_description"], "/", home,
                     f'<script type="application/ld+json">{site_schema}</script>'))
 
     # Kategorier
