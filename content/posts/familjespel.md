@@ -7,11 +7,11 @@ date: 2026-12-06
 category: bradspel
 image: /img/familjespel.png
 ---
-Letar du efter **familjespel** som både barn och vuxna tycker är roliga? Här är 20 sällskapsspel för hela familjen, sorterade efter barnens ålder – från de första spelen för fyraåringar till brädspel som tonåringar och vuxna kan spela tillsammans. Det korta svaret: **Junior Labyrint** för de minsta, **Dobble** och **Kingdomino** när barnen är 6–10 år och **Ticket to Ride: Europe** när alla är lite äldre.
+Letar du efter **familjespel** som både barn och vuxna tycker är roliga? Här är 20 sällskapsspel för familjen – brädspel, kortspel och frågespel sorterade efter barnens ålder, från de första spelen för fyraåringar till spel som tonåringar och vuxna kan spela tillsammans. Det korta svaret: **Junior Labyrint** för de minsta, **Dobble** och **Kingdomino** när barnen är 6–10 år och **Ticket to Ride: Europe** när alla är lite äldre.
 
-För varje spel anger vi hur många som kan spela, åldersrekommendationen och ungefärlig speltid. Uppgifterna kommer från förlagen och kan skilja lite mellan utgåvor, så titta på lådan innan du köper. Åldern på lådan är en rekommendation – du känner ditt barn bäst.
+För varje spel anger vi hur många som kan spela, åldersrekommendationen och ungefärlig speltid. Uppgifterna kommer från förlagen och kan skilja lite mellan utgåvor, så titta på lådan innan du köper. Åldern på lådan är en rekommendation – du känner ditt barn bäst. Alla spel på listan är roliga spel för familjen som går att spela om och om igen.
 
-## Topplista: 5 bästa familjespelen just nu
+## Topplista: bästa sällskapsspelen för familjen just nu
 
 | Spel | Ålder | Spelare | Därför är det bra |
 |---|---|---|---|
@@ -89,7 +89,7 @@ Azul är ett vackert spel där ni samlar kakelplattor och lägger mönster på e
 
 **Spelare:** 2–4 · **Ålder:** 8+ · **Speltid:** 30–45 min
 
-## Familjespel för tonåringar och vuxna tillsammans
+## Brädspel för hela familjen – när barnen är tonåringar
 
 När barnen är äldre kan ni spela samma spel som vuxna spelar. Här är familjespel som fungerar lika bra för en tonåring som för en förälder.
 
@@ -224,6 +224,14 @@ Många familjespel tränar förmågor utan att det märks:
 ### Vilket är det bästa familjespelet?
 
 Det beror på barnens ålder. För de minsta är Junior Labyrint ett av de bästa familjespelen, för barn mellan 6 och 10 år är Dobble och Kingdomino säkra val, och när alla är lite äldre är Ticket to Ride: Europe svårt att slå.
+
+### Vilka är de roligaste spelen för familjen?
+
+Spel med fart och skratt brukar bli störst succé: Halli Galli, Dobble och UNO. Dixit är roligt på ett annat sätt, eftersom alla får använda fantasin.
+
+### Vilka brädspel passar hela familjen?
+
+Carcassonne passar från sju år, och Kingdomino, Azul och Ticket to Ride: Europe från åtta år. De har enkla regler, så barn och vuxna kan spela på samma villkor. För yngre barn är Junior Labyrint ett bra första brädspel.
 
 ### Vilka sällskapsspel passar familjer med barn i olika åldrar?
 
