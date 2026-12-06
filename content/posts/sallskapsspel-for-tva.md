@@ -243,4 +243,6 @@ Ja. Pandemic är det mest kända. I vår stora guide hittar ni fler, som Sky Tea
 
 Börja med spelen i vår guide [Spel för två – 20 bästa spelen för två spelare](/spel-for-tva/), till exempel Patchwork eller Jaipur. Gå sedan vidare till spelen på den här listan.
 
+Är ni fler än två? Se vår topplista med [sällskapsspel för vuxna](/sallskapsspel-for-vuxna/). Och vill ni jämföra med konsol- och mobilspel finns hela listan över [spel för två](/spel-for-tva/).
+
 Letar ni efter en present? Se våra [julklappstips med spel för två](/julklapp-spel-for-tva/). Och vill ni hellre spela i soffan, läs om de [bästa co-op-spelen till PS5](/co-op-spel-ps5/).

@@ -291,7 +291,8 @@ def card(p, kind="grid"):
 
 
 # Handplockade guider i sidopanelen (länktext = crumb, alltså sidans huvudsökord)
-POPULAR = ["spel-for-tva", "sallskapsspel-for-tva", "kortspel-for-tva", "co-op-spel-ps5", "sanka-skepp", "stress-kortspel"]
+POPULAR = ["spel-for-tva", "sallskapsspel-for-vuxna", "familjespel", "sallskapsspel-for-tva", "kortspel-for-tva",
+           "co-op-spel-ps5", "sanka-skepp", "stress-kortspel"]
 JUL_SLUG = "julklapp-spel-for-tva"
 
 

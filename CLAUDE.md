@@ -62,11 +62,13 @@ par: För par · guider: Guider · nyheter: Nyheter
 - Homepage: brand/magazine only. Never target "spel för två" in its title, H1 or meta.
 - /spel-for-tva/: spel för två, spel för två personer, spel för 2.
 - /sallskapsspel-for-tva/: sällskapsspel för två. Link to it with that anchor.
+- /sallskapsspel-for-vuxna/: sällskapsspel vuxna, roliga spel för vuxna, brädspel för vuxna.
+- /familjespel/: familjespel, sällskapsspel familj, roliga familjespel.
 - /stress-kortspel/: stress regler. /sanka-skepp/: sänka skepp + spelplan skriva ut/mall/på papper (PDF in static/img).
 
 ## Article plan
 Done: /spel-for-tva/ (main guide) · /sallskapsspel-for-tva/ ("sällskapsspel för två", secondary "brädspel för två vuxna";
-must NOT reuse games from the main guide) · /co-op-spel-ps5/ (12 games) · /julklapp-spel-for-tva/ · /kortspel-for-tva/ (7 classics with rules + 6 modern card games).
+must NOT reuse games from the main guide) · /co-op-spel-ps5/ (12 games) · /julklapp-spel-for-tva/ · /kortspel-for-tva/ (7 classics with rules + 6 modern card games) · /sallskapsspel-for-vuxna/ · /familjespel/ (6 Dec 2026).
 Full briefs for the next articles: `docs/briefs.md`.
 
 Next, in priority order:

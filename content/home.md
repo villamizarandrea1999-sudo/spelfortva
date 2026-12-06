@@ -12,6 +12,8 @@ Butikerna visar hundratals spel, men berättar sällan vilket som passar just er
 - [Sällskapsspel för två](/sallskapsspel-for-tva/) – brädspel för vuxna som vill ha mer strategi.
 - [Kortspel för två](/kortspel-for-tva/) – klassiker med vanlig kortlek och moderna kortspel.
 - [Co-op-spel till PS5](/co-op-spel-ps5/) – spela tillsammans på samma skärm.
+- [Sällskapsspel för vuxna](/sallskapsspel-for-vuxna/) – partyspel, frågespel och strategispel för spelkvällen.
+- [Familjespel](/familjespel/) – de bästa sällskapsspelen för barn och vuxna tillsammans.
 
 **Spela och lär er:** spela [Sänka skepp](/sanka-skepp/) gratis i webbläsaren eller skriv ut spelplanen, och läs [reglerna till Stress](/stress-kortspel/) innan ni tar fram kortleken.
 

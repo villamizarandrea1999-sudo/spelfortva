@@ -116,7 +116,7 @@ Ett mattehäfte med rutat papper fungerar perfekt.
 
 ## Fler spel för två
 
-Gillar ni Sänka skepp finns det mycket mer att upptäcka. I vår stora guide till [spel för två](/spel-for-tva/) har vi samlat 20 favoriter – från brädspel till konsolspel. Vill ni spela kort hittar ni klassiker och moderna favoriter i guiden [kortspel för två](/kortspel-for-tva/), och för er som vill ha mer strategi finns [sällskapsspel för två](/sallskapsspel-for-tva/). Letar ni efter en present? Se våra [julklappstips med spel för två](/julklapp-spel-for-tva/).
+Gillar ni Sänka skepp finns det mycket mer att upptäcka. I vår stora guide till [spel för två](/spel-for-tva/) har vi samlat 20 favoriter – från brädspel till konsolspel. Vill ni spela kort hittar ni klassiker och moderna favoriter i guiden [kortspel för två](/kortspel-for-tva/) – eller lär er [Stress regler](/stress-kortspel/) och spela direkt med en vanlig kortlek, och för er som vill ha mer strategi finns [sällskapsspel för två](/sallskapsspel-for-tva/). Letar ni efter en present? Se våra [julklappstips med spel för två](/julklapp-spel-for-tva/).
 
 ## Vanliga frågor om Sänka skepp
 

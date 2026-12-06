@@ -10,4 +10,6 @@ I varje guide anger vi hur många som kan spela, hur lång tid ett parti tar, vi
 
 Vill ni spela kort? I guiden [kortspel för två](/kortspel-for-tva/) hittar ni klassiker med vanlig kortlek, som Gin rummy och Chicago, och moderna kortspel gjorda för två. Vill ni ha fart på kvällen, lär er [reglerna till Stress](/stress-kortspel/).
 
+Är ni fler? Läs om [sällskapsspel för vuxna](/sallskapsspel-for-vuxna/) till spelkvällen och de bästa [familjespelen](/familjespel/) för barn och vuxna.
+
 Letar ni efter en present? Se våra [julklappstips med spel för två](/julklapp-spel-for-tva/).
