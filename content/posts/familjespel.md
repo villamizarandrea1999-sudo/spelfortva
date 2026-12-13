@@ -23,7 +23,7 @@ För varje spel anger vi hur många som kan spela, åldersrekommendationen och u
 
 ## Familjespel för små barn (från 4–5 år)
 
-När barnen är små är de bästa familjespelen korta, med få regler och mycket att titta på. Spela gärna i lag med barnet de första gångerna.
+När barnen är små är de bästa familjespelen korta, med få regler och mycket att titta på. Spela gärna i lag med barnet de första gångerna. Fler spel för de minsta, sorterade efter ålder, hittar du i vår guide till [sällskapsspel för barn](/sallskapsspel-barn/).
 
 ### 1. Junior Labyrint
 
@@ -45,7 +45,7 @@ Fia är familjespelet de flesta svenskar har spelat. Ni slår tärning och flytt
 
 ## Familjespel när barnen är 6–10 år
 
-I den här åldern kan barnen följa lite mer avancerade regler, och spelen kan bli roliga på riktigt även för vuxna.
+I den här åldern kan barnen följa lite mer avancerade regler, och spelen kan bli roliga på riktigt även för vuxna. Ska barnen spela själva eller med kompisar, se våra tips på [sällskapsspel för barn](/sallskapsspel-barn/) för 5–6, 7–8 och 9–10 år.
 
 ### 4. Ticket to Ride: First Journey
 
@@ -217,7 +217,7 @@ Många familjespel tränar förmågor utan att det märks:
 - **Spela i lag.** Ett litet barn och en vuxen i samma lag gör att alla kan vara med, även i svårare spel.
 - **Prova ett samarbetsspel.** Har ni barn som har svårt att förlora kan det vara skönt att vinna eller förlora tillsammans.
 - **Håll det kort.** Två korta spel är ofta bättre än ett långt. Sluta medan det fortfarande är roligt.
-- **Ta med spelen ut.** Dobble, UNO och en vanlig kortlek passar på tåget och i stugan. Och har ni bara papper och penna kan ni [spela sänka skepp gratis](/sanka-skepp/) – eller skriva ut vår spelplan.
+- **Ta med spelen ut.** Dobble, UNO och en vanlig kortlek passar på tåget och i stugan. Och har ni bara papper och penna kan ni [spela sänka skepp gratis](/sanka-skepp/) – eller skriva ut vår [sänka skepp spelplan att skriva ut](/sanka-skepp/#sanka-skepp-spelplan-att-skriva-ut-pdf).
 
 ## Vanliga frågor om familjespel
 

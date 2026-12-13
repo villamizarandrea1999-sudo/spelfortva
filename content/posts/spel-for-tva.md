@@ -227,7 +227,7 @@ lank: TODO
 
 ## Bästa spelen för två på konsol och PC
 
-Vill ni hellre spela tillsammans i soffan? Här är de bästa spelen för två på konsol och PC. Fokus ligger på spel där ni kan spela på samma skärm eller i samma lag. Fler tips på PlayStation hittar ni i vår guide till [co-op-spel till PS5](/co-op-spel-ps5/).
+Vill ni hellre spela tillsammans i soffan? Här är de bästa spelen för två på konsol och PC. Fokus ligger på spel där ni kan spela på samma skärm eller i samma lag. Fler tips på PlayStation hittar ni i vår guide till [co-op-spel för två på PS5](/co-op-spel-ps5/).
 
 ### 13. It Takes Two
 
@@ -348,7 +348,7 @@ lank: TODO
 Vill ni spela spel för två gratis, direkt i webbläsaren eller mobilen? Det finns gott om gratisspel på nätet, men många sidor är fulla av reklam och enkla minispel. Här är de gratisalternativ vi själva tycker är värda att prova – särskilt om ni bor på olika ställen.
 
 - **[Board Game Arena](https://boardgamearena.com/)** – spela hundratals riktiga brädspel gratis i webbläsaren, mot varandra eller mot andra. Vissa spel kräver ett betalt premiumkonto, men många är gratis.
-- **[Sänka skepp](/sanka-skepp/)** – vår egen gratisversion av klassikern. Spela mot varandra på samma mobil eller mot datorn, utan nedladdning.
+- **Sänka skepp** – vår egen gratisversion av klassikern. [Spela sänka skepp gratis](/sanka-skepp/) mot varandra på samma mobil eller mot datorn, utan nedladdning – eller använd vår [sänka skepp spelplan att skriva ut](/sanka-skepp/#sanka-skepp-spelplan-att-skriva-ut-pdf) och spela på papper.
 - **[Lichess](https://lichess.org/)** – schack helt gratis och utan reklam. Skicka en länk till den andra och börja spela direkt.
 - **[Codenames online](https://codenames.game/)** – den officiella gratisversionen av Codenames, att spela i webbläsaren.
 - **Wordfeud och Quizkampen** – gratis att ladda ner till mobilen, och perfekta när ni vill spela i er egen takt.

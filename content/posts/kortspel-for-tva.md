@@ -288,6 +288,8 @@ lank: TODO
 
 Har ni en vanlig kortlek hemma kan ni börja direkt med Gin rummy, Kasino, Chicago eller Vändtia. Moderna kortspel som Jaipur och Lost Cities kostar pengar, men ger en ny upplevelse som de flesta klassiker inte har – till exempel att alla kort är gjorda just för två spelare.
 
+Vill ni ha omväxling från korten? Skriv ut vår [sänka skepp spelplan att skriva ut](/sanka-skepp/#sanka-skepp-spelplan-att-skriva-ut-pdf) – det enda ni behöver är två pennor.
+
 ### Hur mycket tid har ni?
 
 Stress och Krig går snabbt och passar en kort paus. Hanamikoji och Schotten Totten tar en kvart till tjugo minuter. Gin rummy och Chicago spelas i flera givar och passar en hel kväll – men ni kan alltid sluta efter ett par givar.

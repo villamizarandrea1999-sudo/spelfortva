@@ -1,5 +1,5 @@
 ---
-title: Sänka skepp – spela gratis & skriv ut spelplan (PDF)
+title: Sänka skepp spelplan – skriv ut (PDF) eller spela gratis
 h1: Sänka skepp – spela gratis för två
 crumb: Sänka skepp
 description: Spela Sänka skepp gratis online mot en vän eller datorn, eller skriv ut spelplanen som PDF. Med regler steg för steg och tips för att vinna.

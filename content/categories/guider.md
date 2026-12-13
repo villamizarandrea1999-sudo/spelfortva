@@ -2,10 +2,10 @@
 title: Guider – spel för två
 description: Våra stora guider till spel för två – topplistor, presenttips och råd om hur ni väljer rätt spel för par, vänner och syskon.
 ---
-Här samlar vi våra största guider till **spel för två**. De täcker alla sätt att spela: brädspel och kortspel vid köksbordet, konsolspel i soffan och mobilspel ni kan spela var ni än är.
+Här samlar vi våra största guider – de vi själva skulle vilja läsa innan vi köper ett nytt spel. I stället för långa produktlistor jämför vi spelen och säger rakt ut vem de passar för, och vem som hellre borde välja något annat. Varje guide har en snabbguide överst, faktarutor med antal spelare, speltid och ålder, råd om hur ni väljer och svar på de vanligaste frågorna.
 
-Guiderna är gjorda för att hjälpa er att välja. I stället för långa produktlistor jämför vi spelen och säger rakt ut vem de passar för – och vem som hellre borde välja något annat. Varje guide har en snabbguide överst om ni har bråttom, faktarutor med antal spelare, speltid och ålder, ett avsnitt om hur ni väljer och svar på de vanligaste frågorna.
+Är ni två, börja med vår stora guide till [spel för två](/spel-for-tva/). Den täcker allt från snabba kortspel vid köksbordet till långa äventyr på konsol och spel ni kan spela i mobilen på var sitt håll.
 
-Den bästa platsen att börja är [Spel för två – 20 bästa spelen för två spelare](/spel-for-tva/), som täcker allt från snabba kortspel till långa äventyr på konsol. Letar ni efter en present inför jul, se våra [julklappstips med spel för två](/julklapp-spel-for-tva/), sorterade efter storlek på presenten och vem den passar för.
+Ska ni bli fler runt bordet? Till spelkvällen med vänner har vi valt ut partyspel, frågespel och strategispel bland våra [sällskapsspel för vuxna](/sallskapsspel-for-vuxna/). När barnen ska vara med hittar ni spel för alla åldrar bland våra [familjespel](/familjespel/) – från de första spelen för fyraåringar till brädspel som tonåringar och föräldrar kan spela på lika villkor.
 
-Vill ni gå djupare inom ett område, läs om [sällskapsspel för två](/sallskapsspel-for-tva/) eller de [bästa co-op-spelen till PS5](/co-op-spel-ps5/).
+Och inför jul har vi samlat [julklappstips](/julklapp-spel-for-tva/) med spel för två, sorterade efter storlek på presenten och vem den passar för.

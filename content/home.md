@@ -14,6 +14,7 @@ Butikerna visar hundratals spel, men berättar sällan vilket som passar just er
 - [Co-op-spel till PS5](/co-op-spel-ps5/) – spela tillsammans på samma skärm.
 - [Sällskapsspel för vuxna](/sallskapsspel-for-vuxna/) – partyspel, frågespel och strategispel för spelkvällen.
 - [Familjespel](/familjespel/) – de bästa sällskapsspelen för barn och vuxna tillsammans.
+- [Sällskapsspel för barn](/sallskapsspel-barn/) – roliga spel sorterade efter ålder, från 3 till 10 år.
 
 **Spela och lär er:** spela [Sänka skepp](/sanka-skepp/) gratis i webbläsaren eller skriv ut spelplanen, och läs [reglerna till Stress](/stress-kortspel/) innan ni tar fram kortleken.
 
