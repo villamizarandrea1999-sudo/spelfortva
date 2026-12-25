@@ -5,7 +5,7 @@ crumb: Stress kortspel
 slug: stress-kortspel
 description: Stress regler steg för steg: så spelar du det snabba kortspelet för två. Med diagram, värdetabell, exempelrunda, tips för att vinna och varianter.
 date: 2026-11-21
-updated: 2026-12-02
+updated: 2026-12-24
 category: bradspel
 image: 1607438802263-ada36dae55c5
 howto: Stress regler i korthet
@@ -135,6 +135,8 @@ Stress passar bra att spela med barn från ungefär sex–sju års ålder, när 
 - **Låt värdetabellen ligga framme.** Klädda kort och ess är svårast i början – tabellen ovan hjälper.
 - **Spela utan "Stress!" första gången.** Lägg till ropet när barnet har förstått hur man lägger kort.
 - **Vuxna kan ge sig själva ett handikapp,** till exempel att bara lägga kort med ena handen.
+
+Gillar barnen Stress? Då hittar ni [fler spel för hela familjen](/familjespel/) i vår topplista – kortspel, brädspel och frågespel sorterade efter ålder.
 
 ## Varianter av Stress
 

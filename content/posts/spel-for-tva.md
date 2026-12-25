@@ -5,7 +5,7 @@ date: 2026-11-14
 category: guider
 image: 1585504198199-20277593b94f
 crumb: Spel för två
-updated: 2026-12-02
+updated: 2026-12-24
 ---
 Letar ni efter **spel för två**? Det korta svaret: vill ni ha ett strategispel till köksbordet, välj **7 Wonders Duel**. Vill ni ha något lugnt och snabbt som alla kan lära sig, välj **Patchwork**. Och vill ni spela tillsammans på konsol finns det inget bättre än **It Takes Two** och **Split Fiction** – två äventyr som bara går att spela med två.
 
@@ -378,6 +378,10 @@ Vid köksbordet passar brädspel och kortspel. I soffan passar konsolspel med de
 ### Hur mycket vill ni lägga?
 
 Små kortspel som Jaipur, Lost Cities och The Fox in the Forest kostar oftast mindre än stora brädspel. Konsolspel kräver förstås en konsol – men It Takes Two och Split Fiction har Friend's Pass, så att bara en av er behöver köpa spelet.
+
+### Blir ni fler än två?
+
+Ibland vill fler vara med. Ska barnen spela, hittar ni [familjespel](/familjespel/) sorterade efter ålder. Och när vännerna kommer över har vi samlat partyspel, frågespel och strategispel i vår topplista med [sällskapsspel för vuxna](/sallskapsspel-for-vuxna/).
 
 ## Vanliga frågor om spel för två
 

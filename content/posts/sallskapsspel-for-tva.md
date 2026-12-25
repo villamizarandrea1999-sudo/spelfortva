@@ -2,7 +2,7 @@
 title: Sällskapsspel för två – 12 bästa spelen för vuxna
 description: Bästa sällskapsspelen för två: 12 brädspel och kortspel för vuxna, med speltid, ålder, svårighetsgrad och vem varje spel passar för.
 date: 2026-11-13
-updated: 2026-12-02
+updated: 2026-12-24
 category: bradspel
 image: 1677188010559-0667a1ed33a0
 crumb: Sällskapsspel för två
@@ -224,6 +224,8 @@ lank: TODO
 **Hur vana är ni?** Börja med Cascadia, Onitama eller Schotten Totten om ni är nya. Är ni vana spelare, prova Targi och Watergate innan ni tar er an Twilight Struggle.
 
 **Tema eller abstrakt?** Gillar ni historia passar Twilight Struggle och Watergate. Föredrar ni rena tankespel, välj Onitama.
+
+**Blir ni fler än två?** Många av spelen här är gjorda bara för två. När vännerna kommer över hittar ni partyspel och strategispel i vår lista med [brädspel för vuxna](/sallskapsspel-for-vuxna/).
 
 ## Vanliga frågor om sällskapsspel för två
 

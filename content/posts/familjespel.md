@@ -3,6 +3,7 @@ title: Familjespel – 20 bästa sällskapsspelen för hela familjen
 h1: Familjespel: de bästa sällskapsspelen för hela familjen
 crumb: Familjespel
 description: Roliga familjespel för barn och vuxna: topplista med de bästa sällskapsspelen för familjen, sorterade efter ålder, antal spelare och speltid.
+updated: 2026-12-24
 date: 2026-12-06
 category: bradspel
 image: /img/familjespel.png
@@ -11,7 +12,9 @@ Letar du efter **familjespel** som både barn och vuxna tycker är roliga? Här 
 
 För varje spel anger vi hur många som kan spela, åldersrekommendationen och ungefärlig speltid. Uppgifterna kommer från förlagen och kan skilja lite mellan utgåvor, så titta på lådan innan du köper. Åldern på lådan är en rekommendation – du känner ditt barn bäst. Alla spel på listan är roliga spel för familjen som går att spela om och om igen.
 
-## Topplista: bästa sällskapsspelen för familjen just nu
+## Bästa sällskapsspel för familjen 2026
+
+Vill ni bara ha ett snabbt svar? Här är våra fem bästa sällskapsspel för familjen just nu. Junior Labyrint och Dobble passar när barnen är små, Kingdomino och Ticket to Ride: First Journey när de börjar gilla lite mer taktik, och Ticket to Ride: Europe när hela familjen vill spela på lika villkor.
 
 | Spel | Ålder | Spelare | Därför är det bra |
 |---|---|---|---|
@@ -91,7 +94,7 @@ Azul är ett vackert spel där ni samlar kakelplattor och lägger mönster på e
 
 ## Brädspel för hela familjen – när barnen är tonåringar
 
-När barnen är äldre kan ni spela samma spel som vuxna spelar. Här är familjespel som fungerar lika bra för en tonåring som för en förälder.
+När barnen är äldre kan ni spela samma spel som vuxna spelar. Här är familjespel som fungerar lika bra för en tonåring som för en förälder. Fler [spel för vuxna](/sallskapsspel-for-vuxna/) – från partyspel till strategispel – hittar ni i vår topplista.
 
 ### 11. Ticket to Ride: Europe
 
@@ -221,7 +224,7 @@ Många familjespel tränar förmågor utan att det märks:
 
 ## Vanliga frågor om familjespel
 
-### Vilket är det bästa familjespelet?
+### Vilket är det bästa sällskapsspelet för familjen?
 
 Det beror på barnens ålder. För de minsta är Junior Labyrint ett av de bästa familjespelen, för barn mellan 6 och 10 år är Dobble och Kingdomino säkra val, och när alla är lite äldre är Ticket to Ride: Europe svårt att slå.
 

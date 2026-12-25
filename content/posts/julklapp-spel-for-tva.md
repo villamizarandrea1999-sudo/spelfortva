@@ -5,7 +5,7 @@ date: 2026-11-14
 category: guider
 image: 1547638375-ebf04735d792
 crumb: Julklappstips: spel för två
-updated: 2026-12-02
+updated: 2026-12-24
 ---
 Letar du efter **julklappstips** – en **present till ett par**, din partner, en vän eller ett syskon? Ett **spel för två** är en julklapp som blir bättre ju mer den används, och den ger något att göra tillsammans under juledagarna. Här är femton spel vi tror passar som julklapp – och vill du jämföra fler, se vår stora guide [Spel för två – 20 bästa spelen för två spelare](/spel-for-tva/).
 
@@ -271,6 +271,8 @@ Många butiker har kampanjer före jul och mellandagsrea efteråt. Så undviker 
 **Har de en konsol?** Kontrollera vilken konsol mottagaren har innan du köper ett tv-spel. It Takes Two, Split Fiction och Overcooked finns till flera konsoler.
 
 **Köp i tid.** Populära spel kan ta slut inför jul, och leveranser tar längre tid i december. Beställ hellre tidigt.
+
+**Ska fler spela?** Till en spelkväll med vänner passar våra tips på [roliga spel för vuxna](/sallskapsspel-for-vuxna/), och till en familj med barn hittar du fler idéer bland våra [familjespel](/familjespel/).
 
 ## Vanliga frågor om julklappar med spel för två
 

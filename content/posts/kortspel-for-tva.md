@@ -5,7 +5,7 @@ date: 2026-11-18
 category: bradspel
 image: 1503482618211-c70b46ede8b0
 crumb: Kortspel för två
-updated: 2026-12-02
+updated: 2026-12-24
 ---
 Letar ni efter **kortspel för två**? Det bästa är att ni inte behöver köpa något alls: med en vanlig kortlek kan ni spela **Gin rummy**, **Chicago** och **Stress** redan i kväll. Vill ni ha något nytt finns det dessutom moderna kortspel som är gjorda just för två spelare – små lådor som får plats i fickan men räcker för hundratals partier.
 
@@ -297,6 +297,8 @@ Stress och Krig går snabbt och passar en kort paus. Hanamikoji och Schotten Tot
 ### Vem spelar ni med?
 
 Med små barn är Finns i sjön, Svälta räv och Krig bäst, eftersom de nästan inte kräver några regler. För två vuxna är Gin rummy, Jaipur och Lost Cities de säkra valen. Ett par som inte vill tävla mot varandra kan välja The Fox in the Forest Duet.
+
+Ska fler än två vara med? Då hittar ni [bästa sällskapsspel för familjen](/familjespel/) i vår topplista, och för de yngsta har vi samlat [kortspel och sällskapsspel för barn](/sallskapsspel-barn/) efter ålder.
 
 ### Tävling eller tur?
 

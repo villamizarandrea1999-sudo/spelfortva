@@ -9,7 +9,7 @@ game: sanka-skepp
 image: /img/sanka-skepp.png
 hero: /img/sanka-skepp.svg
 hero_alt: Illustration av två spelbräden i Sänka skepp med skepp, träffar och missar
-updated: 2026-12-02
+updated: 2026-12-24
 howto: Hur spelar man Sänka skepp?
 ---
 **Sänka skepp** är det klassiska gissningsspelet för två där ni gömmer var sin flotta på ett rutnät och turas om att skjuta på varandras skepp. Den som först sänker hela motståndarens flotta vinner. Här ovanför kan ni spela Sänka skepp gratis direkt i webbläsaren – mot en vän på samma mobil eller dator, eller mot datorn i tre svårighetsgrader.
@@ -117,6 +117,8 @@ Ett mattehäfte med rutat papper fungerar perfekt.
 ## Fler spel för två
 
 Gillar ni Sänka skepp finns det mycket mer att upptäcka. I vår stora guide till [spel för två](/spel-for-tva/) har vi samlat 20 favoriter – från brädspel till konsolspel. Vill ni spela kort hittar ni klassiker och moderna favoriter i guiden [kortspel för två](/kortspel-for-tva/) – eller lär er [Stress regler](/stress-kortspel/) och spela direkt med en vanlig kortlek, och för er som vill ha mer strategi finns [sällskapsspel för två](/sallskapsspel-for-tva/). Letar ni efter en present? Se våra [julklappstips med spel för två](/julklapp-spel-for-tva/).
+
+Sänka skepp är ett bra första strategispel för barn, eftersom det tränar koordinater och logiskt tänkande. Fler tips efter ålder hittar ni bland våra [sällskapsspel för barn](/sallskapsspel-barn/), och vill hela familjen spela tillsammans finns våra [familjespel](/familjespel/).
 
 ## Vanliga frågor om Sänka skepp
 
