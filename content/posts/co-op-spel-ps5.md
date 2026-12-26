@@ -2,7 +2,7 @@
 title: Co-op-spel PS5 för två – 12 bästa soffspelen
 description: Bästa co-op-spelen till PS5 för två i soffan. Vi visar vilka som har delad skärm, online-läge och Friend's Pass – plus åldersgräns.
 date: 2026-11-12
-updated: 2026-11-14
+updated: 2026-12-26
 category: konsol
 image: 1493711662062-fa541adb3fc8
 crumb: Co-op-spel till PS5
@@ -43,7 +43,7 @@ De här spelen är byggda för två från början. Ni följer en berättelse til
 
 ### 1. It Takes Two
 
-Det självklara valet för två spelare. Ni spelar Cody och May, ett par på väg att skiljas som förvandlas till små dockor och måste samarbeta för att ta sig hem. Varje bana bjuder på nya mekaniker – ena stunden ett plattformsspel, nästa ett pusselspel eller en skjutare. Spelet utsågs till Game of the Year på The Game Awards 2021 och kräver två spelare hela vägen.
+Ska ni bara köpa ett co-op-spel till PS5 är det här vårt förslag. Ni styr Cody och May, ett par mitt i en skilsmässa som krymper till dockor och bara tar sig hem om de jobbar ihop. Spelet byter stil från bana till bana, så det blir aldrig enformigt. Det går inte att spela ensam – ni måste vara två hela vägen. It Takes Two utsågs till Game of the Year på The Game Awards 2021.
 
 :::spel
 namn: It Takes Two
@@ -59,7 +59,7 @@ lank: TODO
 
 ### 2. Split Fiction
 
-Split Fiction kommer från samma studio, Hazelight, och släpptes 2025. Två författare fastnar i sina egna berättelser – den ena science fiction, den andra fantasy – och måste hjälpas åt för att ta sig ut. Variationen är ännu större än i It Takes Two, och precis som föregångaren kräver spelet två spelare. Observera att Split Fiction har en högre åldersgräns, PEGI 16, så det passar inte yngre barn.
+Uppföljaren från Hazelight, studion bakom It Takes Two, kom 2025. Här är ni två författare som sugs in i sina egna berättelser – en science fiction-värld och en fantasyvärld – och tar er bara ut genom att hjälpa varandra. Tempot och variationen är ännu högre än i föregångaren, och även här krävs två spelare. Tänk på åldersgränsen: Split Fiction har PEGI 16 och passar inte yngre barn.
 
 :::spel
 namn: Split Fiction
@@ -91,7 +91,7 @@ lank: TODO
 
 ### 4. Overcooked! All You Can Eat
 
-Kaotisk matlagning där ni måste samarbeta för att hinna med beställningarna – i kök som rör sig, brinner eller ligger på isflak. All You Can Eat samlar de två första spelen och deras tillägg i en version till PS5. Banorna är korta, och det blir mycket skrik och skratt.
+Det mest högljudda spelet på listan. Ni lagar mat i kök som rör på sig, fattar eld eller flyter på isflak, och beställningarna kommer snabbare än ni hinner med. All You Can Eat är PS5-versionen som samlar de två första spelen och deras tillägg. Banorna är korta, så det fungerar även när ni bara har en kvart i soffan.
 
 :::spel
 namn: Overcooked! All You Can Eat
@@ -168,7 +168,7 @@ lank: TODO
 
 ### 9. Stardew Valley
 
-Ni bygger upp en gård tillsammans, odlar, fiskar och lär känna invånarna i en liten by. Spelet har delad skärm, och det finns ingen stress – ni spelar i er egen takt.
+Det lugnaste spelet på listan. Tillsammans tar ni hand om en gård: ni odlar, fiskar och blir vänner med folket i den lilla byn. Spelet har delad skärm, och ingen jagar er – ni bestämmer själva hur mycket ni hinner med varje dag.
 
 :::spel
 namn: Stardew Valley

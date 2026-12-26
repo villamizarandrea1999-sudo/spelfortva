@@ -110,6 +110,8 @@ def game_box(m, slug):
 # ---------- Inläsning ----------
 def parse(path):
     raw = path.read_text(encoding="utf-8")
+    # {år} i titel, h1, rubriker och text ersätts med innevarande år – den dagliga bygget byter år automatiskt 1 januari
+    raw = raw.replace("{år}", str(datetime.now().year))
     m = re.match(r"^---\n(.*?)\n---\n(.*)$", raw, re.S)
     meta, body = {}, raw
     if m:
@@ -497,7 +499,7 @@ def build():
     <p class="lead">{esc(p.get('description', ''))}</p>
     {meta_line}
   </header>
-  <div class="post-hero">{thumb(p, 1400, eager=True)}</div>
+  <div class="post-hero">{thumb(p, 1200, eager=True)}</div>
   {notice}
   {toc_html(p)}
   <div class="prose">{p['html']}</div>

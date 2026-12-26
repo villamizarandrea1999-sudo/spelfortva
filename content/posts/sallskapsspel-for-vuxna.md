@@ -1,5 +1,5 @@
 ---
-title: Sällskapsspel för vuxna – topplista: 20 roliga spel (2026)
+title: Sällskapsspel för vuxna – topplista: 20 roliga spel ({år})
 h1: Sällskapsspel för vuxna – 20 roliga spel för spelkvällen
 crumb: Sällskapsspel för vuxna
 description: De bästa och roligaste spelen för vuxna: partyspel, frågespel, strategispel och spel för två. Topplista med spelare, ålder och speltid för varje spel.

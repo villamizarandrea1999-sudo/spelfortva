@@ -8,7 +8,7 @@ I varje guide anger vi hur många som kan spela, hur lång tid ett parti tar, vi
 
 Är ni nya på brädspel, börja med vår stora guide [Spel för två – 20 bästa spelen för två spelare](/spel-for-tva/). Där hittar ni enkla favoriter som Patchwork och Jaipur. Har ni redan spelat dem och vill ha mer att bita i, gå vidare till [sällskapsspel för två](/sallskapsspel-for-tva/) med djupare strategispel, snabba fillers och moderna klassiker.
 
-Vill ni spela kort? I guiden [kortspel för två](/kortspel-for-tva/) hittar ni klassiker med vanlig kortlek, som Gin rummy och Chicago, och moderna kortspel gjorda för två. Vill ni ha fart på kvällen, lär er [reglerna till Stress](/stress-kortspel/).
+Vill ni spela kort? I guiden [kortspel för två](/kortspel-for-tva/) hittar ni klassiker med vanlig kortlek, som Gin rummy och Chicago, och moderna kortspel gjorda för två. Vill ni ha fart på kvällen, lär er [reglerna till Stress](/stress-kortspel/), och vill ni ha ett lugnare kortspel med poäng finns [500 kortspel](/500-kortspel/).
 
 Är ni fler? Läs om [sällskapsspel för vuxna](/sallskapsspel-for-vuxna/) till spelkvällen och de bästa [familjespelen](/familjespel/) för barn och vuxna.
 

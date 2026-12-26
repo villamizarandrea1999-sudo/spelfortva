@@ -12,7 +12,7 @@ Letar du efter **familjespel** som både barn och vuxna tycker är roliga? Här 
 
 För varje spel anger vi hur många som kan spela, åldersrekommendationen och ungefärlig speltid. Uppgifterna kommer från förlagen och kan skilja lite mellan utgåvor, så titta på lådan innan du köper. Åldern på lådan är en rekommendation – du känner ditt barn bäst. Alla spel på listan är roliga spel för familjen som går att spela om och om igen.
 
-## Bästa sällskapsspel för familjen 2026
+## Bästa sällskapsspel för familjen {år}
 
 Vill ni bara ha ett snabbt svar? Här är våra fem bästa sällskapsspel för familjen just nu. Junior Labyrint och Dobble passar när barnen är små, Kingdomino och Ticket to Ride: First Journey när de börjar gilla lite mer taktik, och Ticket to Ride: Europe när hela familjen vill spela på lika villkor.
 
@@ -144,7 +144,7 @@ Smart10 är ett frågespel där varje fråga har tio möjliga svar. Ni turas om 
 
 ## Kortspel för familjen
 
-Kortspel är perfekta familjespel: de tar liten plats, går snabbt och passar både vid köksbordet och i stugan.
+Kortspel är perfekta familjespel: de tar liten plats, går snabbt och passar både vid köksbordet och i stugan. Har ni äldre barn som kan räkna poäng kan ni också prova [500 kortspel](/500-kortspel/), en svensk klassiker med vanlig kortlek.
 
 ### 18. UNO
 
