@@ -3,6 +3,7 @@ title: Sällskapsspel för barn – 20 roliga spel efter ålder (2026)
 h1: Sällskapsspel för barn – roliga spel för alla åldrar
 crumb: Sällskapsspel för barn
 description: De bästa sällskapsspelen för barn, sorterade efter ålder: brädspel, kortspel och roliga spel för barn från 3 till 10 år. Spelare, ålder och speltid.
+updated: 2026-12-26
 date: 2026-12-13
 category: bradspel
 ---
@@ -162,7 +163,7 @@ UNO är kortspelet nästan alla barn kan – men här behöver ni köpa den spec
 
 Fler kortspel med vanlig kortlek, som Vändtia och Krig, hittar ni bland våra [kortspel för två](/kortspel-for-tva/) – där finns reglerna steg för steg.
 
-## Gratis spel att skriva ut
+## Roliga spel för barn som är gratis
 
 Alla roliga spel för barn kostar inte pengar. Med papper och penna kan ni spela klassiker som tre i rad, luffarschack och hänga gubbe – och sänka skepp. Vi har gjort en färdig [sänka skepp spelplan att skriva ut](/sanka-skepp/#sanka-skepp-spelplan-att-skriva-ut-pdf) som PDF, med två rutnät per spelare: ett för de egna skeppen och ett för skotten mot motståndaren. Skriv ut några ark och ta med till bilresan eller restaurangen.
 

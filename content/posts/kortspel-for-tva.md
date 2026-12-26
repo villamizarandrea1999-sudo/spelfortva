@@ -5,7 +5,7 @@ date: 2026-11-18
 category: bradspel
 image: 1503482618211-c70b46ede8b0
 crumb: Kortspel för två
-updated: 2026-12-24
+updated: 2026-12-26
 ---
 Letar ni efter **kortspel för två**? Det bästa är att ni inte behöver köpa något alls: med en vanlig kortlek kan ni spela **Gin rummy**, **Chicago** och **Stress** redan i kväll. Vill ni ha något nytt finns det dessutom moderna kortspel som är gjorda just för två spelare – små lådor som får plats i fickan men räcker för hundratals partier.
 
@@ -33,7 +33,7 @@ I den här guiden har vi delat upp spelen i två delar: **nio klassiska kortspel
 
 ## Klassiska kortspel för två med vanlig kortlek
 
-De här spelen kräver bara en vanlig kortlek med 52 kort. Regler varierar ofta lite från familj till familj – här beskriver vi den vanligaste varianten. Kom gärna överens om reglerna innan ni börjar, så slipper ni diskussioner mitt i partiet.
+De här spelen kräver bara en vanlig kortlek med 52 kort. Regler varierar ofta lite från familj till familj – här beskriver vi den vanligaste varianten. Kom gärna överens om reglerna innan ni börjar, så slipper ni diskussioner mitt i partiet. Gillar ni rummyspel kan ni också prova [500 kortspel](/500-kortspel/) – en svensk klassiker där ni lägger ut kombinationer på bordet och spelar till 500 poäng.
 
 ### 1. Gin rummy – det bästa kortspelet för två vuxna
 
@@ -177,9 +177,9 @@ Krig är det enklaste kortspelet för två. Det kräver ingen strategi alls – 
 
 **Passar för:** Små barn och den som bara vill fördriva tiden.
 
-## Kortspel med 2 kortlekar för två spelare
+## Kortspel med två kortlekar (och jokrar) för två spelare
 
-Har ni två vanliga kortlekar hemma kan ni blanda ihop dem och spela större spel. Två klassiker som fungerar för två är Mulle och Canasta.
+Har ni två vanliga kortlekar hemma kan ni blanda ihop dem och spela större spel. Tre spel som fungerar för två är Mulle, Canasta och Stress med två kortlekar. Av dem är det bara Canasta som alltid spelas med jokrar – fyra stycken. Mulle spelas utan jokrar, och i Stress är jokrarna en valfri variant.
 
 ### Mulle
 
@@ -192,6 +192,12 @@ Mulle är en släkting till Kasino och spelas med två kortlekar, alltså 104 ko
 I Canasta använder ni två kortlekar och fyra jokrar, totalt 108 kort. Målet är att samla kort av samma valör, och sju eller fler kallas en *canasta*. Jokrar och tvåor är vilda kort. När ni bara är två får ni 15 kort var, drar två kort per tur och slänger ett. För att gå ut behöver ni två canastor, och ni spelar flera givar tills någon når 5 000 poäng.
 
 **Passar för:** Två spelare som vill ha ett långt kortspel för en hel kväll.
+
+### Stress med två kortlekar
+
+Stress går också att spela med två kortlekar. Då får varje spelare en hel kortlek på 52 kort i stället för 26 kort. Partierna blir längre och det blir fler lägen där spelhögarna visar samma valör. Vill ni ha jokrar kan ni blanda in dem som kort som får läggas på vad som helst. I övrigt gäller vanliga [Stress regler](/stress-kortspel/).
+
+**Passar för:** Er som redan kan Stress och vill ha längre och mer kaotiska partier.
 
 ## Moderna kortspel för två – att köpa
 
@@ -314,6 +320,10 @@ Med vanlig kortlek är Gin rummy och Kasino två av de mest spelade kortspelen f
 
 Gin rummy, Chicago, Kasino, Tvåmanswhist, Stress, Vändtia, Svälta räv, Finns i sjön och Krig spelas alla med en vanlig kortlek med 52 kort. Ni behöver alltså inte köpa något för att komma igång.
 
+### Vilka kortspel spelar man med två kortlekar?
+
+Mulle och Canasta är de vanligaste kortspelen för två som spelas med två kortlekar. Canasta spelas dessutom med fyra jokrar, alltså 108 kort. Även Stress kan spelas med två kortlekar – då får varje spelare en hel kortlek.
+
 ### Vilka kortspel för två passar barn?
 
 Finns i sjön, Svälta räv och Krig är de enklaste och bygger mest på tur. Vändtia och Stress passar barn som kan siffrorna och vill ha lite mer utmaning.
@@ -326,4 +336,4 @@ Ja. The Fox in the Forest Duet är ett kortspel för två där ni samarbetar i s
 
 Stress är det snabbaste – ett parti tar bara några minuter eftersom ni spelar samtidigt. Bland de moderna kortspelen är Hanamikoji kortast.
 
-Letar ni efter en present? Flera av de moderna kortspelen finns också med i vårt [julklappstips med spel för två](/julklapp-spel-for-tva/).
+Letar ni efter en present? Flera av de moderna kortspelen finns också med i vårt [julklappstips med spel för två](/julklapp-spel-for-tva/). Och löser ni korsord har vi samlat lösningar på [kortspel för två i korsordet](/kortspel-for-tva-korsord/), sorterade efter antal bokstäver.

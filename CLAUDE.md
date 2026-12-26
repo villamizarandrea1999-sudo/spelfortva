@@ -65,11 +65,13 @@ par: För par · guider: Guider · nyheter: Nyheter
 - /sallskapsspel-for-vuxna/: sällskapsspel vuxna, roliga spel för vuxna, brädspel för vuxna.
 - /familjespel/: familjespel, sällskapsspel familj, roliga familjespel.
 - /sallskapsspel-barn/: sällskapsspel barn, roliga spel för barn, kortspel för barn, brädspel för barn. Age sections (3–4, 5–6, 7–8, 9–10 år) will later link out to own age pages.
-- /stress-kortspel/: stress regler. /sanka-skepp/: sänka skepp + spelplan skriva ut/mall/på papper (PDF in static/img).
+- /stress-kortspel/: stress kortspel, kortspel stress, stress regler. /500-kortspel/: 500 kortspel, kortspel 500, 500 regler.
+- /kortspel-for-tva-korsord/: kortspel för två korsord (crossword answers only – keep it clearly separate from /kortspel-for-tva/).
+- /sanka-skepp/: sänka skepp + spelplan skriva ut/mall/på papper (PDF in static/img).
 
 ## Article plan
 Done: /spel-for-tva/ (main guide) · /sallskapsspel-for-tva/ ("sällskapsspel för två", secondary "brädspel för två vuxna";
-must NOT reuse games from the main guide) · /co-op-spel-ps5/ (12 games) · /julklapp-spel-for-tva/ · /kortspel-for-tva/ (7 classics with rules + 6 modern card games) · /sallskapsspel-for-vuxna/ · /familjespel/ (6 Dec 2026) · /sallskapsspel-barn/ (13 Dec 2026).
+must NOT reuse games from the main guide) · /co-op-spel-ps5/ (12 games) · /julklapp-spel-for-tva/ · /kortspel-for-tva/ (7 classics with rules + 6 modern card games) · /sallskapsspel-for-vuxna/ · /familjespel/ (6 Dec 2026) · /sallskapsspel-barn/ (13 Dec 2026) · /500-kortspel/ + /kortspel-for-tva-korsord/ (26 Dec 2026).
 Full briefs for the next articles: `docs/briefs.md`.
 
 Next, in priority order:
@@ -79,7 +81,7 @@ Next, in priority order:
 4. Reviews: 7 Wonders Duel, Patchwork, Jaipur, Codenames Duet, It Takes Two, Split Fiction
 
 Dropped/merged (would cannibalize existing pages): "brädspel för två – topplista" → /sallskapsspel-for-tva/;
-"PS5-spel för två" → /co-op-spel-ps5/. Do NOT write separate card-game rules guides (regler) – allakortspel.se, kortspel.se, regler.io etc. own that SERP.
+"PS5-spel för två" → /co-op-spel-ps5/. Card-game rules pages: allowed again (26 Dec 2026) – /stress-kortspel/ ranks 1–2 for "stress", so it is the model. Only for games with real search volume, and only with rules checked against several sources (describe the most common Swedish version, name the house-rule variants).
 Other ideas from the original plan (spel för 2 gratis online, roliga spel för två, spel för två personer)
 overlap with the main guide and the distans article – check before writing.
 

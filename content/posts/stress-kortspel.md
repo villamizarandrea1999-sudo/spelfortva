@@ -1,16 +1,16 @@
 ---
-title: Stress regler – så spelar du kortspelet steg för steg
+title: Stress kortspel – regler steg för steg för två spelare
 h1: Stress kortspel: regler och tips för två spelare
 crumb: Stress kortspel
 slug: stress-kortspel
-description: Stress regler steg för steg: så spelar du det snabba kortspelet för två. Med diagram, värdetabell, exempelrunda, tips för att vinna och varianter.
+description: Stress kortspel: så spelar du det snabba kortspelet för två. Regler steg för steg, exempelrunda, tips för att vinna och varianter.
 date: 2026-11-21
-updated: 2026-12-24
+updated: 2026-12-26
 category: bradspel
 image: 1607438802263-ada36dae55c5
 howto: Stress regler i korthet
 ---
-**Stress** är ett snabbt kortspel för två – en patiens för två där ni spelar samtidigt, utan turer. Ni får 26 kort var och lägger kort som är ett steg högre eller lägre på två gemensamma spelhögar. Visar högarna samma valör ropar ni "Stress!". Den som först blir av med alla sina kort vinner.
+**Stress kortspel** – eller bara Stress – är ett snabbt kortspel för två, en patiens för två där ni spelar samtidigt, utan turer. Ni får 26 kort var och lägger kort som är ett steg högre eller lägre på två gemensamma spelhögar. Visar högarna samma valör ropar ni "Stress!". Den som först blir av med alla sina kort vinner.
 
 | Stress kortspel i korthet | |
 |---|---|
@@ -40,7 +40,7 @@ Lämna en yta mitt på bordet för de två spelhögarna. Där ska ni båda nå l
 
 ![Upplägg i Stress: varje spelare har en plockhög och en rad med fyra uppvända kort, och i mitten ligger två spelhögar där man lägger kort ett steg högre eller lägre](/img/stress-kortspel-upplagg.svg)
 
-## Spelets gång
+## Så spelar man Stress kortspel
 
 När båda har lagt upp sin rad räknar ni ner och vänder varsitt kort till mitten. Från och med nu finns inga turer. Du spelar så fort du ser ett kort som passar.
 
@@ -182,4 +182,4 @@ Ett parti tar ungefär 5–20 minuter. Det beror på hur snabba ni är och hur o
 
 ## Fler kortspel för två
 
-Gillar du Stress finns det fler spel att prova när ni bara är två. I vår guide till [kortspel för två](/kortspel-for-tva/) hittar du klassiker som Gin rummy, Chicago och Vändtia, och moderna kortspel gjorda för två. Vill du ha fler idéer, från brädspel till konsolspel, finns vår stora guide [Spel för två](/spel-for-tva/). Och för er som vill ha mer strategi finns [sällskapsspel för två](/sallskapsspel-for-tva/). Behöver du en present hittar du idéer bland våra [julklappstips med spel för två](/julklapp-spel-for-tva/).
+Gillar du Stress finns det fler spel att prova när ni bara är två. I vår guide till [kortspel för två](/kortspel-for-tva/) hittar du klassiker som Gin rummy, Chicago och Vändtia, och moderna kortspel gjorda för två. Vill du ha fler idéer, från brädspel till konsolspel, finns vår stora guide [Spel för två](/spel-for-tva/). Och för er som vill ha mer strategi finns [sällskapsspel för två](/sallskapsspel-for-tva/). Behöver du en present hittar du idéer bland våra [julklappstips med spel för två](/julklapp-spel-for-tva/). Vill ni ha ett lugnare kortspel med turer och poäng, prova [kortspelet 500](/500-kortspel/).
