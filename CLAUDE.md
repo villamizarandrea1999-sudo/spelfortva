@@ -38,6 +38,7 @@ from Swedish game shops.
 - GA4: set `SITE["ga_id"]` in build.py; while it is `G-XXXXXXX` no tag is loaded.
 - `python build.py` → `dist/`. Pushing to main triggers GitHub Actions (build + deploy).
 - Future-dated articles publish automatically on their date (daily rebuild).
+- Write years as `{år}` in titles, h1, headings and text (e.g. "(… {år})"): the build replaces it with the current year, so the daily rebuild switches to the new year on 1 January. Exception: the julklapp meta ("Julklappstips 2026") – update it by hand each November.
 - `sponsored: true` adds a "Samarbete" notice and rel="sponsored" to external links.
 - Preview locally with `python -m http.server 8000 --directory dist` (root-relative links
   do not work from file://).
