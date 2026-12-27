@@ -68,12 +68,15 @@ par: För par · guider: Guider · nyheter: Nyheter
 - /sallskapsspel-barn/: sällskapsspel barn, roliga spel för barn, kortspel för barn, brädspel för barn. Age sections (3–4, 5–6, 7–8, 9–10 år) will later link out to own age pages.
 - /stress-kortspel/: stress kortspel, kortspel stress, stress regler. /500-kortspel/: 500 kortspel, kortspel 500, 500 regler.
 - /tarningsspel/: tärningsspel, tärningsspel 10000, populära tärningsspel, tärningsspel bluff (10000 section has its own anchor; a separate 10000 page later would cannibalize – expand the section instead).
+- /rummy-kortspel/: rummy kortspel. /kasino-kortspel/: kasino/casino kortspel. /canasta-kortspel/: canasta kortspel. /kille-kortspel/: kille kortspel (killelek, played with lives – never money).
+- /kortspel-for-tre/: kortspel för tre (list page linking to the rules pages).
+- /kortspel-for-tva/ keeps short game summaries that link on to the full rules pages – do not expand them into full rules (cannibalization).
 - /kortspel-for-tva-korsord/: kortspel för två korsord (crossword answers only – keep it clearly separate from /kortspel-for-tva/).
 - /sanka-skepp/: sänka skepp + spelplan skriva ut/mall/på papper (PDF in static/img).
 
 ## Article plan
 Done: /spel-for-tva/ (main guide) · /sallskapsspel-for-tva/ ("sällskapsspel för två", secondary "brädspel för två vuxna";
-must NOT reuse games from the main guide) · /co-op-spel-ps5/ (12 games) · /julklapp-spel-for-tva/ · /kortspel-for-tva/ (7 classics with rules + 6 modern card games) · /sallskapsspel-for-vuxna/ · /familjespel/ (6 Dec 2026) · /sallskapsspel-barn/ (13 Dec 2026) · /500-kortspel/ + /kortspel-for-tva-korsord/ (26 Dec 2026) · /tarningsspel/ (27 Dec 2026).
+must NOT reuse games from the main guide) · /co-op-spel-ps5/ (12 games) · /julklapp-spel-for-tva/ · /kortspel-for-tva/ (7 classics with rules + 6 modern card games) · /sallskapsspel-for-vuxna/ · /familjespel/ (6 Dec 2026) · /sallskapsspel-barn/ (13 Dec 2026) · /500-kortspel/ + /kortspel-for-tva-korsord/ (26 Dec 2026) · /tarningsspel/, /rummy-kortspel/, /kasino-kortspel/, /canasta-kortspel/, /kille-kortspel/, /kortspel-for-tre/ (27 Dec 2026).
 Full briefs for the next articles: `docs/briefs.md`.
 
 Next, in priority order:

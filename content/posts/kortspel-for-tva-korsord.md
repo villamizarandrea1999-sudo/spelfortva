@@ -4,6 +4,7 @@ h1: Kortspel för två – korsordslösningar
 crumb: Kortspel för två – korsord
 slug: kortspel-for-tva-korsord
 description: Söker du lösningen på "kortspel för två" i korsordet? Här är vanliga svar sorterade efter antal bokstäver – och hur spelen går till.
+updated: 2026-12-27
 date: 2026-12-26
 category: guider
 ---
@@ -47,7 +48,7 @@ Stress är ett snabbt kortspel för två där ni spelar samtidigt, utan turer. N
 
 ### KASINO (6 bokstäver)
 
-Kasino är en svensk klassiker där man tar kort från bordet genom att matcha eller bygga summor med korten på handen. Det går att spela med fler, men det är ett av de mest spelade kortspelen för två. Se [Kasino i vår guide](/kortspel-for-tva/#3-kasino-den-svenska-klassikern-for-tva).
+Kasino är en svensk klassiker där man tar kort från bordet genom att matcha eller bygga summor med korten på handen. Det går att spela med fler, men det är ett av de mest spelade kortspelen för två. Läs alla [Kasino regler](/kasino-kortspel/).
 
 ### EKARTE eller ECARTE (6 bokstäver)
 
@@ -61,11 +62,11 @@ Piquet är ett av de äldsta kortspelen för två, också det från Frankrike oc
 
 ### CANASTA (7 bokstäver)
 
-Canasta är ett rummyspel som spelas med två kortlekar och fyra jokrar. Målet är att samla sju eller fler kort av samma valör. Det spelas ofta i par, men fungerar också för två. Se [Canasta i vår guide](/kortspel-for-tva/#canasta).
+Canasta är ett rummyspel som spelas med två kortlekar och fyra jokrar. Målet är att samla sju eller fler kort av samma valör. Det spelas ofta i par, men fungerar också för två. Läs alla [Canasta regler](/canasta-kortspel/).
 
 ### GINRUMMY (8 bokstäver)
 
-Gin rummy är ett rummyspel gjort för två. Ni samlar tretal, fyrtal och stegar på handen och försöker få så få poäng som möjligt i kort som inte passar in. Läs mer om [Gin rummy](/kortspel-for-tva/#1-gin-rummy-det-basta-kortspelet-for-tva-vuxna).
+Gin rummy är ett rummyspel gjort för två. Ni samlar tretal, fyrtal och stegar på handen och försöker få så få poäng som möjligt i kort som inte passar in. Läs mer om [Gin rummy](/kortspel-for-tva/#1-gin-rummy-det-basta-kortspelet-for-tva-vuxna) och grundspelet i våra [Rummy regler](/rummy-kortspel/).
 
 ### FEMHUNDRA (9 bokstäver)
 

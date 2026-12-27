@@ -48,6 +48,8 @@ Gin rummy är skapat för två spelare och är för många det självklara svare
 - När er dödvikt är 10 poäng eller mindre får ni "knacka" och avsluta given. Har ni ingen dödvikt alls är det "gin", som ger bonuspoäng.
 - Den med lägst dödvikt vinner skillnaden i poäng. Ni spelar flera givar, ofta till 100 poäng.
 
+Gin rummy är en variant av vanlig rummy, där man lägger ut kombinationerna på bordet under spelets gång. Se våra [Rummy regler](/rummy-kortspel/).
+
 **Passar för:** Par och vänner som vill ha ett riktigt strategiskt kortspel som går att spela i timmar.
 
 ### 2. Chicago – poängjakt och stick
@@ -81,6 +83,8 @@ Kasino är ett av Sveriges mest kända kortspel och fungerar allra bäst för tv
 - När händerna är tomma delas 4 nya kort ut till var och en, så länge korthögen räcker.
 - När korten är slut räknar ni poäng: ruter tio ("stora kasino") 2 poäng, spader två ("lilla kasino") 1 poäng, varje ess 1 poäng, flest spader 2 poäng, flest kort 1 poäng och sista intaget 1 poäng – plus era tabbar.
 - Ni spelar flera givar, ofta tills någon når 16 poäng.
+
+Vill ni ha alla detaljer, med exempelrunda och husregler? Läs våra [Kasino regler](/kasino-kortspel/).
 
 **Passar för:** Två spelare som gillar att räkna och planera. Bra för barn som kan addera.
 
@@ -189,7 +193,7 @@ Mulle är en släkting till Kasino och spelas med två kortlekar, alltså 104 ko
 
 ### Canasta
 
-I Canasta använder ni två kortlekar och fyra jokrar, totalt 108 kort. Målet är att samla kort av samma valör, och sju eller fler kallas en *canasta*. Jokrar och tvåor är vilda kort. När ni bara är två får ni 15 kort var, drar två kort per tur och slänger ett. För att gå ut behöver ni två canastor, och ni spelar flera givar tills någon når 5 000 poäng.
+I Canasta använder ni två kortlekar och fyra jokrar, totalt 108 kort. Målet är att samla kort av samma valör, och sju eller fler kallas en *canasta*. Jokrar och tvåor är vilda kort. När ni bara är två får ni 15 kort var, drar två kort per tur och slänger ett. För att gå ut behöver ni två canastor, och ni spelar flera givar tills någon når 5 000 poäng. Vilda kort, röda och svarta treor och poängräkningen hittar ni i våra [Canasta regler](/canasta-kortspel/).
 
 **Passar för:** Två spelare som vill ha ett långt kortspel för en hel kväll.
 
@@ -302,7 +306,7 @@ Stress och Krig går snabbt och passar en kort paus. Hanamikoji och Schotten Tot
 
 ### Vem spelar ni med?
 
-Med små barn är Finns i sjön, Svälta räv och Krig bäst, eftersom de nästan inte kräver några regler. För två vuxna är Gin rummy, Jaipur och Lost Cities de säkra valen. Ett par som inte vill tävla mot varandra kan välja The Fox in the Forest Duet.
+Med små barn är Finns i sjön, Svälta räv och Krig bäst, eftersom de nästan inte kräver några regler. För två vuxna är Gin rummy, Jaipur och Lost Cities de säkra valen. Ett par som inte vill tävla mot varandra kan välja The Fox in the Forest Duet. Och blir ni tre har vi samlat tio [kortspel för tre](/kortspel-for-tre/).
 
 Ska fler än två vara med? Då hittar ni [bästa sällskapsspel för familjen](/familjespel/) i vår topplista, och för de yngsta har vi samlat [kortspel och sällskapsspel för barn](/sallskapsspel-barn/) efter ålder.
 

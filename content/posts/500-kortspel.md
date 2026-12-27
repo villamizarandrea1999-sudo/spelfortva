@@ -4,11 +4,12 @@ h1: 500 kortspel: regler, poäng och tips
 crumb: 500 kortspel
 slug: 500-kortspel
 description: Så spelar du kortspelet 500: regler steg för steg, poängtabell, exempelrunda och tips. Fungerar för två spelare och upp till fyra.
+updated: 2026-12-27
 date: 2026-12-26
 category: guider
 howto: 500 regler i korthet
 ---
-**500** – eller Femhundra – är ett klassiskt svenskt kortspel i rummy-familjen. Ni drar och slänger kort och lägger ut tretal, fyrtal och stegar på bordet för att samla poäng. Den som först passerar 500 poäng vinner. Här går vi igenom 500 kortspel steg för steg: hur ni delar ut, hur en runda går till, vad korten är värda och hur ni räknar poäng. Allt ni behöver är en vanlig kortlek.
+**500** – eller Femhundra – är ett klassiskt svenskt kortspel i rummy-familjen, släkt med vanlig [Rummy](/rummy-kortspel/). Ni drar och slänger kort och lägger ut tretal, fyrtal och stegar på bordet för att samla poäng. Den som först passerar 500 poäng vinner. Här går vi igenom 500 kortspel steg för steg: hur ni delar ut, hur en runda går till, vad korten är värda och hur ni räknar poäng. Allt ni behöver är en vanlig kortlek.
 
 Spelet har spelats i svenska hem i generationer, och därför finns det många husregler. Vi beskriver den vanligaste versionen och säger tydligt när familjer brukar spela på olika sätt. Bestäm husreglerna innan ni börjar, så slipper ni diskussioner när poängen ska räknas.
 

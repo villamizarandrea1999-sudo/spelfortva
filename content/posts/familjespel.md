@@ -144,7 +144,7 @@ Smart10 är ett frågespel där varje fråga har tio möjliga svar. Ni turas om 
 
 ## Kortspel för familjen
 
-Kortspel är perfekta familjespel: de tar liten plats, går snabbt och passar både vid köksbordet och i stugan. Har ni äldre barn som kan räkna poäng kan ni också prova [500 kortspel](/500-kortspel/), en svensk klassiker med vanlig kortlek. Och har ni bara några tärningar hemma finns regler till Yatzy, 10000 och fler klassiska [tärningsspel](/tarningsspel/).
+Kortspel är perfekta familjespel: de tar liten plats, går snabbt och passar både vid köksbordet och i stugan. Har ni äldre barn som kan räkna poäng kan ni också prova [500 kortspel](/500-kortspel/), en svensk klassiker med vanlig kortlek. Och har ni bara några tärningar hemma finns regler till Yatzy, 10000 och fler klassiska [tärningsspel](/tarningsspel/). Har ni en killelek är [Kille](/kille-kortspel/) ett roligt spel när ni är många, och är ni tre hittar ni fler tips bland våra [kortspel för tre](/kortspel-for-tre/).
 
 ### 18. UNO
 
