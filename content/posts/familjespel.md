@@ -3,7 +3,7 @@ title: Familjespel – 20 bästa sällskapsspelen för hela familjen
 h1: Familjespel: de bästa sällskapsspelen för hela familjen
 crumb: Familjespel
 description: Roliga familjespel för barn och vuxna: topplista med de bästa sällskapsspelen för familjen, sorterade efter ålder, antal spelare och speltid.
-updated: 2026-12-24
+updated: 2026-12-27
 date: 2026-12-06
 category: bradspel
 image: /img/familjespel.png
@@ -144,7 +144,7 @@ Smart10 är ett frågespel där varje fråga har tio möjliga svar. Ni turas om 
 
 ## Kortspel för familjen
 
-Kortspel är perfekta familjespel: de tar liten plats, går snabbt och passar både vid köksbordet och i stugan. Har ni äldre barn som kan räkna poäng kan ni också prova [500 kortspel](/500-kortspel/), en svensk klassiker med vanlig kortlek.
+Kortspel är perfekta familjespel: de tar liten plats, går snabbt och passar både vid köksbordet och i stugan. Har ni äldre barn som kan räkna poäng kan ni också prova [500 kortspel](/500-kortspel/), en svensk klassiker med vanlig kortlek. Och har ni bara några tärningar hemma finns regler till Yatzy, 10000 och fler klassiska [tärningsspel](/tarningsspel/).
 
 ### 18. UNO
 

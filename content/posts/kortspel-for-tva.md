@@ -5,7 +5,7 @@ date: 2026-11-18
 category: bradspel
 image: 1503482618211-c70b46ede8b0
 crumb: Kortspel för två
-updated: 2026-12-26
+updated: 2026-12-27
 ---
 Letar ni efter **kortspel för två**? Det bästa är att ni inte behöver köpa något alls: med en vanlig kortlek kan ni spela **Gin rummy**, **Chicago** och **Stress** redan i kväll. Vill ni ha något nytt finns det dessutom moderna kortspel som är gjorda just för två spelare – små lådor som får plats i fickan men räcker för hundratals partier.
 
@@ -336,4 +336,4 @@ Ja. The Fox in the Forest Duet är ett kortspel för två där ni samarbetar i s
 
 Stress är det snabbaste – ett parti tar bara några minuter eftersom ni spelar samtidigt. Bland de moderna kortspelen är Hanamikoji kortast.
 
-Letar ni efter en present? Flera av de moderna kortspelen finns också med i vårt [julklappstips med spel för två](/julklapp-spel-for-tva/). Och löser ni korsord har vi samlat lösningar på [kortspel för två i korsordet](/kortspel-for-tva-korsord/), sorterade efter antal bokstäver.
+Letar ni efter en present? Flera av de moderna kortspelen finns också med i vårt [julklappstips med spel för två](/julklapp-spel-for-tva/). Och löser ni korsord har vi samlat lösningar på [kortspel för två i korsordet](/kortspel-for-tva-korsord/), sorterade efter antal bokstäver. Vill ni byta korten mot tärningar, se våra regler till [tärningsspel för två](/tarningsspel/) som 10000 och Yatzy.

@@ -3,7 +3,7 @@ title: Sällskapsspel för vuxna – topplista: 20 roliga spel ({år})
 h1: Sällskapsspel för vuxna – 20 roliga spel för spelkvällen
 crumb: Sällskapsspel för vuxna
 description: De bästa och roligaste spelen för vuxna: partyspel, frågespel, strategispel och spel för två. Topplista med spelare, ålder och speltid för varje spel.
-updated: 2026-12-26
+updated: 2026-12-27
 date: 2026-12-06
 category: bradspel
 ---
@@ -208,7 +208,7 @@ Här är hela listan samlad, så att du snabbt kan jämföra antal spelare, åld
 
 Att välja rätt spel för vuxna är bara början – stämningen avgör om spelkvällen blir lyckad. Några saker som gör stor skillnad:
 
-- **Börja med något kort.** Ett partyspel eller frågespel på en kvart är en bra uppvärmning. När alla är med kan ni ta fram ett längre brädspel.
+- **Börja med något kort.** Ett partyspel, ett frågespel eller ett par [roliga tärningsspel](/tarningsspel/) som 10000 är en bra uppvärmning. När alla är med kan ni ta fram ett längre brädspel.
 - **Låt en person förklara.** Den som kan spelet förklarar det kort och tydligt, och ni spelar en provomgång. Det går fortare än att alla läser regelboken.
 - **Anpassa efter gruppen.** Är det någon som inte vill tävla, välj ett samarbetsspel som [Just One](#2-just-one). Är det många som inte känner varandra är Codenames och [Wavelength](#3-wavelength) bra, eftersom de får alla att prata.
 - **Blanda lagen.** I lagspel som Alias och Codenames blir det roligare om par och bästa vänner inte alltid hamnar i samma lag.
