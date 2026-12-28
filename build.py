@@ -18,6 +18,10 @@ SITE = {
     "country": "SE",
     # Google Analytics 4: byt ut mot ert riktiga mät-ID. Så länge det står XXXXXXX laddas ingen spårning.
     "ga_id": "G-XXXXXXX",
+    # Kontaktformulär (Formspree): avstängda tills ett riktigt formulär-ID finns.
+    # Slå på: sätt contact_form_enabled till True och byt DIN-FORM-ID mot ert ID.
+    "contact_form_enabled": False,
+    "formspree_id": "DIN-FORM-ID",
 }
 ACTIVE_CATS = set()  # kategorier med minst en publicerad artikel (sätts i build())
 # Ordningen här styr menyn
@@ -108,10 +112,21 @@ def game_box(m, slug):
 
 
 # ---------- Inläsning ----------
+def apply_form_flag(raw):
+    """[[form]]…[[/form]] visas bara när kontaktformulären är påslagna, [[noform]]…[[/noform]] bara när de är avstängda.
+    {formspree_id} ersätts med formulär-ID:t."""
+    on = SITE.get("contact_form_enabled") and SITE.get("formspree_id") not in (None, "", "DIN-FORM-ID")
+    keep, drop = ("form", "noform") if on else ("noform", "form")
+    raw = re.sub(r"\[\[%s\]\].*?\[\[/%s\]\]\n?" % (drop, drop), "", raw, flags=re.S)
+    raw = re.sub(r"\[\[/?%s\]\]\n?" % keep, "", raw)
+    return raw.replace("{formspree_id}", SITE.get("formspree_id") or "")
+
+
 def parse(path):
     raw = path.read_text(encoding="utf-8")
     # {år} i titel, h1, rubriker och text ersätts med innevarande år – den dagliga bygget byter år automatiskt 1 januari
     raw = raw.replace("{år}", str(datetime.now().year))
+    raw = apply_form_flag(raw)
     m = re.match(r"^---\n(.*?)\n---\n(.*)$", raw, re.S)
     meta, body = {}, raw
     if m:

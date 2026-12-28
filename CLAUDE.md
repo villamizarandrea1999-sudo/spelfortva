@@ -35,6 +35,7 @@ from Swedish game shops.
 - Sidebar "Populära guider" = `POPULAR` list in build.py; link text = each article's `crumb` (keep it equal to its main keyword).
   The julklapp guide is added there and on the homepage 1 Nov–24 Dec (`jul_season()`).
 - Empty categories are hidden from the menu, sidebar and sitemap (page exists, noindex).
+- Contact forms disabled until Formspree ID and e-mail are provided – set contact_form_enabled: true and replace DIN-FORM-ID (both in `SITE` in build.py; pages use `[[form]]…[[/form]]` / `[[noform]]…[[/noform]]` and `{formspree_id}`).
 - GA4: set `SITE["ga_id"]` in build.py; while it is `G-XXXXXXX` no tag is loaded.
 - `python build.py` → `dist/`. Pushing to main triggers GitHub Actions (build + deploy).
 - Future-dated articles publish automatically on their date (daily rebuild).

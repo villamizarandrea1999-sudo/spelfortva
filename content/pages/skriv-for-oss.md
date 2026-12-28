@@ -2,7 +2,7 @@
 title: Skriv för oss
 description: Vill du publicera en artikel på Spel för två? Läs våra riktlinjer för gästinlägg och samarbeten.
 date: 2026-11-14
-updated: 2026-12-26
+updated: 2026-12-28
 ---
 Vi tar emot gästinlägg och samarbeten som passar våra läsare: spel, teknik, nöje, relationer och fritid.
 
@@ -27,16 +27,21 @@ Spel för två läses av svenskar som letar efter spel att spela tillsammans –
 
 ## Så går det till
 
-1. Skicka ditt förslag med formuläret nedan: ämne, en kort beskrivning och din webbplats.
+1. Skicka ditt förslag[[form]] med formuläret nedan[[/form]]: ämne, en kort beskrivning och din webbplats.
 2. Vi läser förslaget och hör av oss om det passar sajten.
 3. Du skickar texten. Vi granskar den innan publicering och kan föreslå ändringar.
 
+[[form]]
 ## Skicka en förfrågan
 
-<form class="form" action="https://formspree.io/f/DIN-FORM-ID" method="POST">
+<form class="form" action="https://formspree.io/f/{formspree_id}" method="POST">
   <input name="namn" placeholder="Namn" required>
   <input type="email" name="email" placeholder="E-post" required>
   <input name="webbplats" placeholder="Din webbplats">
   <textarea name="meddelande" rows="5" placeholder="Berätta om ditt förslag" required></textarea>
   <button type="submit">Skicka</button>
 </form>
+[[/form]]
+[[noform]]
+Vi öppnar snart för förfrågningar om gästinlägg och samarbeten – välkommen tillbaka om några dagar.
+[[/noform]]
