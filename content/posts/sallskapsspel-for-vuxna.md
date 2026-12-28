@@ -3,7 +3,7 @@ title: Sällskapsspel för vuxna – topplista: 20 roliga spel ({år})
 h1: Sällskapsspel för vuxna – 20 roliga spel för spelkvällen
 crumb: Sällskapsspel för vuxna
 description: De bästa och roligaste spelen för vuxna: partyspel, frågespel, strategispel och spel för två. Topplista med spelare, ålder och speltid för varje spel.
-updated: 2026-12-27
+updated: 2026-12-28
 date: 2026-12-06
 category: bradspel
 ---
@@ -167,7 +167,7 @@ Tvåpersonersversionen av 7 Wonders. Ni bygger varsin civilisation genom att vä
 
 ### 19. Jaipur
 
-Ett snabbt kortspel där ni är två handlare som byter varor och kameler på marknaden. Det gäller att sälja vid rätt tillfälle – innan motståndaren hinner före. Vill ni spela kort med en vanlig kortlek i stället, se våra [kortspel för två](/kortspel-for-tva/).
+Ett snabbt kortspel där ni är två handlare som byter varor och kameler på marknaden. Det gäller att sälja vid rätt tillfälle – innan motståndaren hinner före. Vill ni spela kort med en vanlig kortlek i stället, se våra [kortspel för två](/kortspel-for-tva/) – eller lär er den svenska klassikern [Kasino](/kasino-kortspel/).
 
 **Spelare:** 2 · **Ålder:** 12+ · **Speltid:** ca 30 min
 

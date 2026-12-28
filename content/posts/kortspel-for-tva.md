@@ -5,7 +5,7 @@ date: 2026-11-18
 category: bradspel
 image: 1503482618211-c70b46ede8b0
 crumb: Kortspel för två
-updated: 2026-12-27
+updated: 2026-12-28
 ---
 Letar ni efter **kortspel för två**? Det bästa är att ni inte behöver köpa något alls: med en vanlig kortlek kan ni spela **Gin rummy**, **Chicago** och **Stress** redan i kväll. Vill ni ha något nytt finns det dessutom moderna kortspel som är gjorda just för två spelare – små lådor som får plats i fickan men räcker för hundratals partier.
 
@@ -30,6 +30,20 @@ I den här guiden har vi delat upp spelen i två delar: **nio klassiska kortspel
 | Hanamikoji | Modernt | Egen kortlek | Kort tid men stora beslut |
 | The Fox in the Forest | Modernt | Egen kortlek | Er som gillar stick |
 | The Fox in the Forest Duet | Modernt (samarbete) | Egen kortlek | Er som vill spela tillsammans |
+
+## Regler för kortspel – steg för steg
+
+Vill ni lära er ett klassiskt kortspel ordentligt? Här är alla våra regelsidor, med exempelrunda, poängtabell och vanliga husregler.
+
+- [Stress regler](/stress-kortspel/) – det snabbaste kortspelet för två, där ni spelar samtidigt.
+- [500 kortspel regler](/500-kortspel/) – svensk klassiker i rummy-familjen för 2–4 spelare.
+- [Rummy regler](/rummy-kortspel/) – samla kombinationer och bli först av med korten.
+- [Kasino regler](/kasino-kortspel/) – ta kort från bordet och samla poäng, bäst för två.
+- [Canasta regler](/canasta-kortspel/) – två kortlekar med jokrar, för två eller fyra i lag.
+- [Kille regler](/kille-kortspel/) – byta och bluffa med killelek när ni är tre eller fler.
+- [Kortspel för tre](/kortspel-for-tre/) – tio kortspel som fungerar när ni är tre.
+- [Kortspel för två i korsordet](/kortspel-for-tva-korsord/) – lösningar sorterade efter antal bokstäver.
+- [Tärningsspel och regler för 10000](/tarningsspel/) – Yatzy, 10000, bluff och fler spel med tärningar.
 
 ## Klassiska kortspel för två med vanlig kortlek
 

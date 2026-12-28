@@ -3,7 +3,7 @@ title: Sällskapsspel för barn – 20 roliga spel efter ålder ({år})
 h1: Sällskapsspel för barn – roliga spel för alla åldrar
 crumb: Sällskapsspel för barn
 description: De bästa sällskapsspelen för barn, sorterade efter ålder: brädspel, kortspel och roliga spel för barn från 3 till 10 år. Spelare, ålder och speltid.
-updated: 2026-12-26
+updated: 2026-12-28
 date: 2026-12-13
 category: bradspel
 ---
@@ -45,7 +45,7 @@ Fia är det brädspel de flesta svenska barn spelar först. Ni slår tärning, f
 
 ## Sällskapsspel för barn 5–6 år
 
-Femåringar och sexåringar kan följa enkla regler, räkna lite och klarar spel där man måste vara snabb. Här fungerar spel med fart och skratt allra bäst, och de första strategispelen börjar bli roliga.
+Femåringar och sexåringar kan följa enkla regler, räkna lite och klarar spel där man måste vara snabb. Här fungerar spel med fart och skratt allra bäst, och de första strategispelen börjar bli roliga. Fler tips, sorterade efter vad barnet gillar, hittar du i vår guide till [sällskapsspel för barn 6 år](/sallskapsspel-barn-6-ar/).
 
 ### 4. Rhino Hero
 
@@ -161,7 +161,7 @@ UNO är kortspelet som de flesta barn redan har stött på – men här behöver
 
 **Spelare:** 2–10 · **Ålder:** 7+
 
-Fler kortspel med vanlig kortlek, som Vändtia och Krig, hittar ni bland våra [kortspel för två](/kortspel-for-tva/) – där finns reglerna steg för steg.
+Fler kortspel med vanlig kortlek, som Vändtia och Krig, hittar ni bland våra [kortspel för två](/kortspel-for-tva/) – där finns reglerna steg för steg. När barnet kan räkna till 14 är [Kasino](/kasino-kortspel/) ett bra nästa steg, och har ni en killelek hemma är [Kille](/kille-kortspel/) roligt när ni är många. Gillar barnen att slå tärning finns regler till Yatzy och fler [tärningsspel](/tarningsspel/).
 
 ## Roliga spel för barn som är gratis
 

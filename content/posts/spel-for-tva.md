@@ -5,7 +5,7 @@ date: 2026-11-14
 category: guider
 image: 1585504198199-20277593b94f
 crumb: Spel för två
-updated: 2026-12-24
+updated: 2026-12-28
 ---
 Letar ni efter **spel för två**? Det korta svaret: vill ni ha ett strategispel till köksbordet, välj **7 Wonders Duel**. Vill ni ha något lugnt och snabbt som alla kan lära sig, välj **Patchwork**. Och vill ni spela tillsammans på konsol finns det inget bättre än **It Takes Two** och **Split Fiction** – två äventyr som bara går att spela med två.
 
@@ -377,7 +377,7 @@ Vid köksbordet passar brädspel och kortspel. I soffan passar konsolspel med de
 
 ### Hur mycket vill ni lägga?
 
-Små kortspel som Jaipur, Lost Cities och The Fox in the Forest kostar oftast mindre än stora brädspel. Konsolspel kräver förstås en konsol – men It Takes Two och Split Fiction har Friend's Pass, så att bara en av er behöver köpa spelet.
+Små kortspel som Jaipur, Lost Cities och The Fox in the Forest kostar oftast mindre än stora brädspel. Och med en vanlig kortlek kan ni spela klassiker som [Rummy](/rummy-kortspel/) och Stress utan att köpa något alls. Konsolspel kräver förstås en konsol – men It Takes Two och Split Fiction har Friend's Pass, så att bara en av er behöver köpa spelet.
 
 ### Blir ni fler än två?
 
@@ -395,7 +395,7 @@ Samarbetsspel fungerar ofta bäst för par: Codenames Duet, Sky Team och It Take
 
 ### Finns det bra spel för två som är gratis?
 
-Ja. Wordfeud och Quizkampen är gratis att ladda ner, och på Board Game Arena kan ni spela många brädspel gratis i webbläsaren. Och med en vanlig kortlek kan ni spela klassiska [kortspel för två](/kortspel-for-tva/), som Gin rummy och Stress.
+Ja. Wordfeud och Quizkampen är gratis att ladda ner, och på Board Game Arena kan ni spela många brädspel gratis i webbläsaren. Och med en vanlig kortlek kan ni spela klassiska [kortspel för två](/kortspel-for-tva/), som Gin rummy och Stress. Letar ni efter svaret till krysset har vi samlat lösningar på [kortspel för två i korsord](/kortspel-for-tva-korsord/).
 
 ### Vilka spel för 2 är lättast att lära sig?
 

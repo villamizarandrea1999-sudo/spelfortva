@@ -3,7 +3,7 @@ title: Familjespel – 20 bästa sällskapsspelen för hela familjen
 h1: Familjespel: de bästa sällskapsspelen för hela familjen
 crumb: Familjespel
 description: Roliga familjespel för barn och vuxna: topplista med de bästa sällskapsspelen för familjen, sorterade efter ålder, antal spelare och speltid.
-updated: 2026-12-27
+updated: 2026-12-28
 date: 2026-12-06
 category: bradspel
 image: /img/familjespel.png
@@ -48,7 +48,7 @@ Fia är familjespelet de flesta svenskar har spelat. Ni slår tärning och flytt
 
 ## Familjespel när barnen är 6–10 år
 
-I den här åldern kan barnen följa lite mer avancerade regler, och spelen kan bli roliga på riktigt även för vuxna. Ska barnen spela själva eller med kompisar, se våra tips på [sällskapsspel för barn](/sallskapsspel-barn/) för 5–6, 7–8 och 9–10 år.
+I den här åldern kan barnen följa lite mer avancerade regler, och spelen kan bli roliga på riktigt även för vuxna. Ska barnen spela själva eller med kompisar, se våra tips på [sällskapsspel för barn](/sallskapsspel-barn/) för 5–6, 7–8 och 9–10 år – och vår egen guide med [spel för 6-åringar](/sallskapsspel-barn-6-ar/).
 
 ### 4. Ticket to Ride: First Journey
 
@@ -144,7 +144,7 @@ Smart10 är ett frågespel där varje fråga har tio möjliga svar. Ni turas om 
 
 ## Kortspel för familjen
 
-Kortspel är perfekta familjespel: de tar liten plats, går snabbt och passar både vid köksbordet och i stugan. Har ni äldre barn som kan räkna poäng kan ni också prova [500 kortspel](/500-kortspel/), en svensk klassiker med vanlig kortlek. Och har ni bara några tärningar hemma finns regler till Yatzy, 10000 och fler klassiska [tärningsspel](/tarningsspel/). Har ni en killelek är [Kille](/kille-kortspel/) ett roligt spel när ni är många, och är ni tre hittar ni fler tips bland våra [kortspel för tre](/kortspel-for-tre/).
+Kortspel är perfekta familjespel: de tar liten plats, går snabbt och passar både vid köksbordet och i stugan. Har ni äldre barn som kan räkna poäng kan ni också prova [500 kortspel](/500-kortspel/), en svensk klassiker med vanlig kortlek. Och har ni bara några tärningar hemma finns regler till Yatzy, 10000 och fler klassiska [tärningsspel](/tarningsspel/). Vill de vuxna och tonåringarna ha ett längre kortspel med två kortlekar är [Canasta](/canasta-kortspel/) en klassiker. Har ni en killelek är [Kille](/kille-kortspel/) ett roligt spel när ni är många, och är ni tre hittar ni fler tips bland våra [kortspel för tre](/kortspel-for-tre/).
 
 ### 18. UNO
 
