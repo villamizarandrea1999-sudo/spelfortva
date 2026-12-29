@@ -6,7 +6,8 @@ description: Roliga familjespel för barn och vuxna: topplista med de bästa sä
 updated: 2026-12-28
 date: 2026-12-06
 category: bradspel
-image: /img/familjespel.png
+image: 1577896849786-738ed6c78bd3
+image_alt: Föräldrar och barn spelar brädspel i vardagsrummet
 ---
 Letar du efter **familjespel** som både barn och vuxna tycker är roliga? Här är 20 sällskapsspel för familjen – brädspel, kortspel och frågespel sorterade efter barnens ålder, från de första spelen för fyraåringar till spel som tonåringar och vuxna kan spela tillsammans. Det korta svaret: **Junior Labyrint** för de minsta, **Dobble** och **Kingdomino** när barnen är 6–10 år och **Ticket to Ride: Europe** när alla är lite äldre.
 

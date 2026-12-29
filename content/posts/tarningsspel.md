@@ -7,6 +7,8 @@ description: Populära tärningsspel med regler: 10000, Yatzy, bluffspel och fle
 updated: 2026-12-29
 date: 2026-12-27
 category: guider
+image: 1570303345338-e1f0eddf4946
+image_alt: Vita tärningar i luften under ett kast
 howto: Tärningsspel 10000 – regler steg för steg
 ---
 **Tärningsspel** är några av de enklaste sällskapsspelen som finns: ett par tärningar, papper och penna räcker för en hel kväll. Här går vi igenom de mest populära tärningsspelen i Sverige – med fullständiga regler för **10000**, en kort genomgång av **Yatzy**, bluffspelet med tärningsbägare och några klassiker till. Alla spel fungerar för två, och de flesta lika bra när ni är fler.

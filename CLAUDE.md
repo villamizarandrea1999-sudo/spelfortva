@@ -27,6 +27,7 @@ from Swedish game shops.
 - Game boxes in articles: a `:::spel` … `:::` block with namn, spelare, speltid, alder,
   passar, omdome, lank (affiliate link; `TODO` keeps the "Se pris" button inactive).
 - Articles with 4+ H2 headings get an automatic table of contents.
+- Every article has its own `image:` (Unsplash photo id, free licence – never Unsplash+) + `image_alt:` (Swedish). No two articles share a photo; pick one that shows the article's actual topic.
 - Optional front matter: `h1` (H1 differs from the title tag), `crumb` (short breadcrumb name),
   `game: <slug>` (embeds `static/games/<slug>.js` at the top; its CSS is inlined), `hero` + `hero_alt`.
 - Sänka skepp (/sanka-skepp/): vanilla JS game. Engine + AI are DOM-free (testable in Node via

@@ -46,7 +46,7 @@ CAT_IMAGES = {
     "konsol": "1509198397868-475647b2a1e5",
     "mobil": "1564049489314-60d154ff107d",
     "par": "1629760946220-5693ee4c46ac",
-    "guider": "1585504198199-20277593b94f",
+    "guider": "1762068383473-f59f4dc614e0",
     "nyheter": "1769288361820-898812b71482",
 }
 ROOT = Path(__file__).parent
@@ -287,7 +287,7 @@ def thumb(p, w=800, eager=False):
     if not url:
         return f'<div class="thumb ph" aria-hidden="true"><span>{esc(CATEGORIES.get(p["category"], ""))}</span></div>'
     lazy = "" if eager else ' loading="lazy"'
-    return f'<div class="thumb"><img src="{esc(url)}" alt="{esc(p["title"])}"{lazy}></div>'
+    return f'<div class="thumb"><img src="{esc(url)}" alt="{esc(p.get("image_alt") or p["title"])}"{lazy}></div>'
 
 
 def tag(p):

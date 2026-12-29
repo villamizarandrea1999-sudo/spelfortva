@@ -7,6 +7,8 @@ description: Så spelar du kortspelet 500: regler steg för steg, poängtabell, 
 updated: 2026-12-29
 date: 2026-12-26
 category: guider
+image: 1531415505195-40f140d44392
+image_alt: En hand med en solfjäder av spelkort
 howto: 500 regler i korthet
 ---
 **500** – eller Femhundra – är den svenska klassikern i rummy-familjen där varje utlagt kort ger poäng. Du får bygga vidare på motspelarnas kombinationer och ta poängen själv, och du kan plocka upp hela slänghögen på en gång. Ni spelar rond efter rond, och den som först passerar 500 poäng vinner. Nedan går vi igenom 500 kortspel steg för steg: utdelning, turordning, poängtabell och en exempelrunda.

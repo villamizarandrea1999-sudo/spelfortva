@@ -7,6 +7,8 @@ description: Kasino kortspel (casino): regler steg för steg, kortens värden, p
 updated: 2026-12-29
 date: 2026-12-27
 category: guider
+image: 1601162937667-08f083516d57
+image_alt: Spelkort som läggs ut på ett vitt bord
 howto: Kasino kortspel – regler i korthet
 ---
 **Kasino** – ibland stavat casino – är ett av Sveriges mest spelade kortspel. Det här kasino kortspel går ut på att ta kort från bordet med korten på handen, antingen ett kort med samma värde eller flera kort som tillsammans blir samma värde. Den som samlar flest poängkort – ess, spader, lilla och stora kasino – vinner. Trots namnet har spelet ingenting med spel om pengar att göra.

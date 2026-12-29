@@ -3,7 +3,8 @@ title: Julklappstips: 15 spel för två – present till par och vänner
 description: Julklappstips 2026: 15 spel för två som present till par, vänner och syskon – små kortspel, brädspel och konsolspel för alla budgetar.
 date: 2026-11-14
 category: guider
-image: 1547638375-ebf04735d792
+image: 1741321650126-32cbd6990f94
+image_alt: En stapel med brädspel i lådor
 crumb: Julklappstips: spel för två
 updated: 2026-12-24
 ---

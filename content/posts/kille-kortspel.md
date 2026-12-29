@@ -6,6 +6,8 @@ slug: kille-kortspel
 description: Kille kortspel: så spelar ni med killekort – kortens ordning, vad Kuku, Husar och Harlekin gör, en exempelrunda och tips. För 3–12 spelare.
 date: 2026-12-27
 category: guider
+image: 1605420801008-456056f2c700
+image_alt: Spelare håller upp var sitt kort vid bordet
 howto: Kille kortspel – regler i korthet
 ---
 **Kille** är ett gammalt svenskt kortspel som spelas med en egen kortlek – **killekort** eller killeleken – och inte med en vanlig kortlek. Det här kille kortspel är enkelt i grunden: alla får ett kort, och den som har lägst kort när rundan är slut förlorar. Men killeleken har specialkort som Kuku, Husar och Harlekin, och de gör varje runda oförutsägbar.

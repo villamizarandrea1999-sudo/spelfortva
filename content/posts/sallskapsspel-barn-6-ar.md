@@ -5,6 +5,8 @@ crumb: Sällskapsspel för barn 6 år
 description: Roliga sällskapsspel för barn 6 år: brädspel, kortspel och spel som 6-åringar klarar själva – och som vuxna gärna spelar med. Spelare, ålder, speltid.
 date: 2026-12-28
 category: bradspel
+image: 1721930878634-41c6f5f0746f
+image_alt: Små barn spelar ett spel tillsammans
 ---
 Söker du **sällskapsspel för barn 6 år**? Sex år är en härlig spelålder. Många barn kan nu räkna prickarna på en tärning direkt, vänta på sin tur och följa regler med några steg – men de vill fortfarande att det ska gå fort och kännas spännande. Här är 12 spel som passar en 6-åring: brädspel, kortspel, spel som tränar siffror och bokstäver och ett par gratis spel. Det korta svaret: **Ticket to Ride: First Journey** och **Dragomino** som brädspel, **Dobble** och **Halli Galli** som snabba kortspel och **Stress** om ni bara har en vanlig kortlek.
 

@@ -7,6 +7,8 @@ description: Rummy kortspel: så spelar du klassisk rummy steg för steg – utd
 updated: 2026-12-29
 date: 2026-12-27
 category: guider
+image: 1660327401446-749a3c2e6b8e
+image_alt: Spelare håller en hand med kort i ruter vid ett kortbord
 howto: Rummy kortspel – regler i korthet
 ---
 **Rummy** är grundspelet som Gin rummy, Canasta och 500 bygger på – och det enklaste av dem att lära sig. I det här rummy kortspel handlar allt om att bli av med korten först: du samlar tretal, fyrtal och stegar och lägger ut dem, och den som går ut får poäng för korten som motspelarna har kvar. Allt ni behöver är en vanlig kortlek.

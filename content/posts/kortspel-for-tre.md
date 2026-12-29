@@ -7,6 +7,8 @@ description: Kortspel för tre spelare: 10 klassiker som fungerar bra när ni ä
 updated: 2026-12-29
 date: 2026-12-27
 category: bradspel
+image: 1764786076961-cf295d0600bc
+image_alt: Tre personer spelar kort runt ett bord
 ---
 Letar ni efter **kortspel för tre**? Många kortspel är gjorda för två eller fyra, men det finns gott om klassiker som fungerar riktigt bra när ni är tre runt bordet. Här är tio kortspel för tre spelare – de flesta med en vanlig kortlek – med en kort beskrivning av varje och länk till fullständiga regler när vi har dem. Det korta svaret: **Kasino** eller **Rummy** om ni vill ha något lugnt, **Plump** eller **Hjärter** om ni gillar stickspel och **Kille** om ni har en killelek hemma.
 

@@ -4,7 +4,8 @@ description: Bästa sällskapsspelen för två: 12 brädspel och kortspel för v
 date: 2026-11-13
 updated: 2026-12-24
 category: bradspel
-image: 1677188010559-0667a1ed33a0
+image: 1677094365560-9f88ce594e7c
+image_alt: Två personer spelar brädspel vid ett bord
 crumb: Sällskapsspel för två
 ---
 Letar ni efter **sällskapsspel för två**? Här är de tolv bästa brädspelen för två vuxna som vill ha lite mer att bita i: djupa strategispel för en lång kväll, snabba fillers när ni bara har en halvtimme och moderna klassiker som fungerar lika bra med två som med fler.

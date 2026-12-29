@@ -4,6 +4,7 @@ description: Kortspel för två: 9 klassiker med vanlig kortlek och 6 moderna ko
 date: 2026-11-18
 category: bradspel
 image: 1503482618211-c70b46ede8b0
+image_alt: Två personer spelar kort, den ena håller en hand med kort
 crumb: Kortspel för två
 updated: 2026-12-28
 ---

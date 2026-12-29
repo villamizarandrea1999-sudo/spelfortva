@@ -6,6 +6,8 @@ slug: canasta-kortspel
 description: Canasta kortspel: regler steg för steg för fyra spelare i lag och för två. Vilda kort, treor, slänghögen, poängtabell och exempel på poängräkning.
 date: 2026-12-27
 category: guider
+image: 1541278107931-e006523892df
+image_alt: En stor hög med blandade spelkort
 howto: Canasta kortspel – regler i korthet
 ---
 **Canasta** är ett rummyspel med två kortlekar och fyra jokrar, där målet är att samla sju kort av samma valör – en canasta. Det här canasta kortspel spelas klassiskt av fyra personer i två lag, men fungerar också mycket bra för två. Ett parti går till 5 000 poäng och räcker gott för en hel kväll.

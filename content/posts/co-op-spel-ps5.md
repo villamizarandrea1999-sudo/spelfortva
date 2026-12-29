@@ -5,6 +5,7 @@ date: 2026-11-12
 updated: 2026-12-26
 category: konsol
 image: 1493711662062-fa541adb3fc8
+image_alt: Två personer spelar tv-spel med var sin handkontroll
 crumb: Co-op-spel till PS5
 ---
 Vill ni spela tillsammans på samma skärm? Här är de tolv bästa **co-op-spelen till PS5 för två** i soffan. För varje spel visar vi om det har delad skärm eller lokalt samarbete, om ni kan spela online, om det har Friend's Pass (så att bara en av er behöver köpa spelet) och vilken åldersgräns det har.

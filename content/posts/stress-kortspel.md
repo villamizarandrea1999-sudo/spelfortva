@@ -8,6 +8,7 @@ date: 2026-11-21
 updated: 2026-12-29
 category: bradspel
 image: 1607438802263-ada36dae55c5
+image_alt: Spelkort utlagda på en rutig duk under ett kortspel
 howto: Stress regler i korthet
 ---
 **Stress kortspel** – eller bara Stress – är ett snabbt kortspel för två, en patiens för två där ni spelar samtidigt, utan turer. Ni får 26 kort var och lägger kort som är ett steg högre eller lägre på två gemensamma spelhögar. Visar högarna samma valör ropar ni "Stress!". Den som först blir av med alla sina kort vinner.

@@ -4,6 +4,7 @@ description: 20 bästa spelen för två: brädspel, kortspel, konsol och mobil. 
 date: 2026-11-14
 category: guider
 image: 1585504198199-20277593b94f
+image_alt: Brädspel med spelplan, kort och pjäser på ett bord
 crumb: Spel för två
 updated: 2026-12-28
 ---

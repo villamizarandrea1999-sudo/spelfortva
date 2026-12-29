@@ -7,6 +7,8 @@ description: Söker du lösningen på "kortspel för två" i korsordet? Här är
 updated: 2026-12-29
 date: 2026-12-26
 category: guider
+image: 1769162019638-cbe843e00a2b
+image_alt: Blyertspenna på ett korsord
 ---
 Fastnat på **kortspel för två** i korsordet? Här är vanliga lösningar på korsordsledtråden, sorterade efter antal bokstäver – från fyra bokstäver (KRIG) till tolv (TVÅMANSWHIST). Den vanligaste ledtråden "kortspel för två 6 bokstäver" har flera möjliga svar: STRESS, KASINO, EKARTE och PIQUET. Jämför med de bokstäver du redan har från korsande ord.
 

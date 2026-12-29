@@ -6,6 +6,8 @@ description: De bästa och roligaste spelen för vuxna: partyspel, frågespel, s
 updated: 2026-12-28
 date: 2026-12-06
 category: bradspel
+image: 1677188010559-0667a1ed33a0
+image_alt: Vuxna vänner spelar brädspel runt ett bord
 ---
 Letar du efter **sällskapsspel för vuxna**? Här är 20 roliga spel för vuxna som gör en spelkväll med vänner, kollegor eller familj rolig på riktigt – från snabba partyspel som får alla att skratta till frågespel och strategispel för er som vill tänka lite mer. Det korta svaret: **Codenames** om ni är många, **Hitster** om ni gillar musik, **Ticket to Ride** om ni vill ha ett brädspel som alla förstår och **Wingspan** om ni vill ha något lugnt och vackert.
 

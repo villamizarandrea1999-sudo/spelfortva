@@ -6,6 +6,8 @@ description: De bästa sällskapsspelen för barn, sorterade efter ålder: bräd
 updated: 2026-12-28
 date: 2026-12-13
 category: bradspel
+image: 1770652453111-c38e37f5e6ad
+image_alt: Barn spelar brädspel på golvet
 ---
 Letar du efter **sällskapsspel för barn** som faktiskt blir spelade? Här är 20 roliga spel för barn, sorterade efter ålder – från de första spelen för treåringar till brädspel och kortspel som tioåringar kan spela på riktigt mot vuxna. Det korta svaret: **Junior memory** och **Junior Labyrint** för de minsta, **Rhino Hero** och **Dobble** för 5–6 år, **Carcassonne** och **Kingdomino** för 7–8 år och **Ticket to Ride: Europe** när barnen är 9–10 år.
 
