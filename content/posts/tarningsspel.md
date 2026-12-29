@@ -4,6 +4,7 @@ h1: Tärningsspel: populära spel och regler steg för steg
 crumb: Tärningsspel
 slug: tarningsspel
 description: Populära tärningsspel med regler: 10000, Yatzy, bluffspel och fler. Så spelar ni steg för steg – med poängtabell och tips. Passar för två och fler.
+updated: 2026-12-29
 date: 2026-12-27
 category: guider
 howto: Tärningsspel 10000 – regler steg för steg
@@ -90,6 +91,21 @@ Du står fortfarande utanför spelet och behöver 1 000 poäng på en tur för a
 5. Du har passerat 1 000 och stannar. Du skriver upp 1 400 och är med i spelet.
 
 Hade du fått nita i steg 4 hade alla 400 poäng försvunnit, och du hade fortfarande stått utanför.
+
+### Så räknar du sannolikhet i 10000
+
+Hur stor är risken för nita? Med poängtabellen ovan kan man räkna ut den exakt. Ett kast är nita när det varken finns en etta, en femma eller en kombination.
+
+| Tärningar kvar att slå | Risk för nita |
+|---|---|
+| 1 | 4 av 6 – ca 67 % |
+| 2 | 16 av 36 – ca 44 % |
+| 3 | ca 28 % |
+| 4 | ca 16 % |
+| 5 | ca 8 % |
+| 6 | ca 2 % |
+
+Med fem eller sex tärningar är det nästan alltid värt att slå. Med tre tärningar nitar du ungefär var fjärde gång, och med två nästan varannan gång – då lönar det sig oftast att stanna om turen redan är värd mycket. En sak gör det lättare: får alla sex tärningar poäng slår du alla sex igen. Därför kan det vara värt att chansa med en sista tärning när turen är värd lite. Spelar ni med andra husregler, till exempel utan tre par, ändras siffrorna en aning.
 
 ### Vanliga husregler i 10000
 

@@ -4,7 +4,7 @@ h1: Kortspel för två – korsordslösningar
 crumb: Kortspel för två – korsord
 slug: kortspel-for-tva-korsord
 description: Söker du lösningen på "kortspel för två" i korsordet? Här är vanliga svar sorterade efter antal bokstäver – och hur spelen går till.
-updated: 2026-12-27
+updated: 2026-12-29
 date: 2026-12-26
 category: guider
 ---
@@ -79,6 +79,15 @@ Svälta räv är ett turspel för två där man vänder kort och måste betala m
 ### TVÅMANSWHIST (12 bokstäver)
 
 Tvåmanswhist är en variant av whist för två spelare, där ni tar stick med en vanlig kortlek. Läs mer om [Tvåmanswhist](/kortspel-for-tva/#4-tvamanswhist-stickspel-for-bara-tva).
+
+## Så löser du korsordet
+
+- **Räkna rutorna först.** De flesta svar på "kortspel för två" har 4–9 bokstäver. Kolla tabellen ovan för rätt antal.
+- **Använd korsande bokstäver.** Har du en bokstav på plats två eller tre går det snabbt att utesluta. KASINO och STRESS har båda sex bokstäver – men är andra bokstaven A är det KASINO, och är den T är det STRESS.
+- **Å, ä och ö är egna bokstäver.** SVÄLTARÄV har nio rutor, och ä tar en egen ruta.
+- **Svar med flera ord skrivs ihop.** Gin rummy blir GINRUMMY och Svälta räv SVÄLTARÄV, utan mellanslag.
+- **Kolla stavningen.** En del spel har två stavningar, som EKARTE och ECARTE eller KASINO och CASINO. Prova båda om bokstäverna inte stämmer.
+- **Läs ledtråden noga.** Står det "kortspel" utan "för två" kan svaret vara ett spel för fler, som KILLE eller WHIST.
 
 Vill ni spela i stället för att lösa korsord? I vår guide [kortspel för två](/kortspel-for-tva/) hittar ni regler till klassikerna och tips på moderna kortspel, och i den stora guiden [spel för två](/spel-for-tva/) finns brädspel och konsolspel för två.
 

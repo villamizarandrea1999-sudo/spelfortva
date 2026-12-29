@@ -4,14 +4,14 @@ h1: 500 kortspel: regler, poäng och tips
 crumb: 500 kortspel
 slug: 500-kortspel
 description: Så spelar du kortspelet 500: regler steg för steg, poängtabell, exempelrunda och tips. Fungerar för två spelare och upp till fyra.
-updated: 2026-12-27
+updated: 2026-12-29
 date: 2026-12-26
 category: guider
 howto: 500 regler i korthet
 ---
-**500** – eller Femhundra – är ett klassiskt svenskt kortspel i rummy-familjen, släkt med vanlig [Rummy](/rummy-kortspel/). Ni drar och slänger kort och lägger ut tretal, fyrtal och stegar på bordet för att samla poäng. Den som först passerar 500 poäng vinner. Här går vi igenom 500 kortspel steg för steg: hur ni delar ut, hur en runda går till, vad korten är värda och hur ni räknar poäng. Allt ni behöver är en vanlig kortlek.
+**500** – eller Femhundra – är den svenska klassikern i rummy-familjen där varje utlagt kort ger poäng. Du får bygga vidare på motspelarnas kombinationer och ta poängen själv, och du kan plocka upp hela slänghögen på en gång. Ni spelar rond efter rond, och den som först passerar 500 poäng vinner. Nedan går vi igenom 500 kortspel steg för steg: utdelning, turordning, poängtabell och en exempelrunda.
 
-Spelet har spelats i svenska hem i generationer, och därför finns det många husregler. Vi beskriver den vanligaste versionen och säger tydligt när familjer brukar spela på olika sätt. Bestäm husreglerna innan ni börjar, så slipper ni diskussioner när poängen ska räknas.
+Nästan varje familj har sin egen variant av 500 – särskilt när det gäller slänghögen och vad esset är värt. Här står den vanligaste versionen, och husreglerna har vi samlat längre ner. Skriv upp vad ni har kommit överens om på protokollet, så slipper ni bråka om det när poängen ska räknas.
 
 | 500 kortspel i korthet | |
 |---|---|
@@ -25,20 +25,15 @@ Spelet har spelats i svenska hem i generationer, och därför finns det många h
 
 Målet i 500 är att samla poäng genom att lägga ut kombinationer av kort framför dig. Varje kort du lägger ut ger pluspoäng, och kort som du har kvar på handen när rundan tar slut ger minuspoäng. Ni spelar flera rundor och för protokoll. Den som först passerar 500 poäng vinner.
 
-Det finns två sorters kombinationer:
-
-- **Tretal eller fyrtal:** tre eller fyra kort av samma valör, till exempel tre åttor eller fyra kungar.
-- **Stege:** tre eller fler kort i följd i samma färg, till exempel 5♥ 6♥ 7♥.
-
-Esset får ligga lågt (ess–2–3) eller högt (dam–kung–ess) i en stege, men inte båda samtidigt. Kung–ess–2 är alltså inte en giltig stege.
+Kombinationerna är desamma som i resten av rummy-familjen – tre eller fyra lika, eller minst tre kort i följd i samma färg. Är ni nya på tretal och stegar finns grunderna, med bilder, i våra [Rummy regler](/rummy-kortspel/). Det som skiljer 500 är hur esset får användas: det får ligga lågt (ess–2–3) eller högt (dam–kung–ess) i en stege, men inte båda samtidigt. Kung–ess–2 är alltså inte en giltig stege.
 
 ## 500 regler i korthet
 
 1. Blanda en vanlig kortlek utan jokrar. Är ni två får ni 13 kort var, är ni fler får ni 7 kort var.
-2. Lägg resten av korten med baksidan upp som talong och vänd upp översta kortet bredvid. Det blir slänghögen.
+2. Resten av leken blir talong. Vänd upp ett kort bredvid och lägg slänghögen utspridd, så att alla kort syns.
 3. På din tur drar du antingen översta kortet från talongen eller tar upp slänghögen – men bara om du direkt kan använda ett kort därifrån i en kombination.
 4. Lägg ut tretal, fyrtal och stegar framför dig, och lägg gärna till kort på kombinationer som redan ligger på bordet.
-5. Avsluta turen genom att slänga ett kort på slänghögen.
+5. Lägg ett kort överst på slänghögen – då är din tur slut.
 6. Rundan tar slut när någon blir av med alla sina kort. Utlagda kort ger pluspoäng och kort på handen ger minuspoäng.
 7. Spela fler rundor tills någon har passerat 500 poäng.
 
@@ -52,7 +47,7 @@ Utse en giv. Given blandar och delar ut korten ett i taget medsols, med baksidan
 
 Resten av korten blir talongen. Lägg den mitt på bordet och vänd upp översta kortet bredvid – det är början på slänghögen. Lägg slänghögen så att alla kort syns lite grann, solfjäderformat. Det är viktigt i 500, eftersom ni ofta vill veta vad som ligger längre ner i högen.
 
-Spelaren till vänster om given börjar. Inför nästa runda går given vidare medsols.
+Den som sitter närmast given medsols gör första draget. Nästa runda delar den spelaren ut.
 
 ## Så går en runda till
 
@@ -72,7 +67,7 @@ Att ta högen kan ge dig många kort att lägga ut, men också många kort som d
 
 ### 2. Lägg ut kombinationer
 
-Efter att du har dragit får du lägga ut så många kombinationer du vill: tretal, fyrtal och stegar. Du får också **lägga till** kort på kombinationer som redan ligger på bordet – både dina egna och motspelarnas. Har motspelaren lagt ut 6♣ 7♣ 8♣ kan du alltså lägga till 9♣.
+När du har dragit får du lägga ut hur många kombinationer du vill. Här ligger det stora i 500: du får bygga vidare på **alla** kombinationer på bordet, även motspelarens, och poängen blir dina. Har motspelaren 6♣ 7♣ 8♣ framför sig kan du alltså spela 9♣.
 
 Ett kort som du lägger till på någon annans kombination lägger du framför dig själv, och det räknas som dina poäng. Säg högt vilken kombination kortet hör till, så att det inte blir förvirring. En del spelar med husregeln att man måste ha lagt ut en egen kombination innan man får lägga till på andras.
 
@@ -80,7 +75,7 @@ Du måste inte lägga ut något. Ibland är det smartare att vänta – men kom 
 
 ### 3. Släng ett kort
 
-Turen slutar när du lägger ett kort från handen med bildsidan upp på slänghögen. Sedan är det nästa spelares tur.
+Avsluta med att lägga ett kort öppet på slänghögen. Tänk efter innan du väljer: i 500 kan kortet du slänger bli just det som gör att nästa spelare vill ta upp hela högen.
 
 ### När tar rundan slut?
 
@@ -134,6 +129,14 @@ Spelar ni med bonus för att gå ut får du 50 poäng extra, alltså 105 poäng 
 5. **Titta på vad motspelaren tar.** Tar motspelaren upp en femma från högen samlar hen troligen femmor eller en stege runt femman. Släng inte kort som passar där.
 6. **Gå ut när det lönar sig.** Ibland är det bättre att gå ut snabbt och lämna motspelaren med en full hand än att samla fler kombinationer själv.
 
+## Vanliga misstag i 500
+
+- **Att ta högen utan att kunna använda den.** Du får bara ta slänghögen om du genast lägger ut ett kort därifrån. Kolla det innan du sträcker dig efter högen – spelar ni med straff kan ett misstag kosta 50 eller 100 poäng.
+- **Att sitta kvar med ess och klädda kort.** De ger flest minuspoäng om någon annan går ut. Ett ensamt ess som inte passar någonstans är ofta bättre att slänga än att spara.
+- **Att glömma bordet.** Många letar bara efter kombinationer på sin egen hand och missar att ett kort passar på en stege som redan ligger ute. Gå igenom bordet varje tur.
+- **Att slänga kort som passar motspelaren.** Ett kort som går att lägga till på en kombination på bordet gör det lätt för nästa spelare att ta upp högen.
+- **Att inte bestämma husreglerna först.** Esset, straffet för högen och bonusen för att gå ut varierar mellan familjer. Ta det innan första kortet delas ut.
+
 ## Varianter av 500
 
 - **Med jokrar:** blanda in en eller två jokrar som fungerar som valfritt kort i en kombination. De brukar vara värda 15 poäng.
@@ -143,7 +146,7 @@ Spelar ni med bonus för att gå ut får du 50 poäng extra, alltså 105 poäng 
 - **Bonus för att gå ut:** den som går ut får 50 extra poäng.
 - **Måste slänga sista kortet:** man får bara gå ut genom att slänga sitt sista kort, inte genom att lägga ut alla kort.
 
-Gillar ni 500 kan ni också prova andra klassiska [kortspel för två](/kortspel-for-tva/), som Gin rummy och Kasino. Vill ni ha något snabbare, lär er [Stress regler](/stress-kortspel/) – där spelar ni samtidigt utan turer. Ska barnen och resten av familjen vara med finns fler tips bland våra [familjespel](/familjespel/), och i vår stora guide [spel för två](/spel-for-tva/) hittar ni brädspel, kortspel och konsolspel för två.
+Gillar ni 500 kan ni också prova andra klassiska [kortspel för två](/kortspel-for-tva/), som Gin rummy och Kasino. Och har ni fastnat på ett kryss finns svaren under [kortspel för två i korsord](/kortspel-for-tva-korsord/) – Femhundra är ett av dem. Vill ni ha något snabbare, lär er [Stress regler](/stress-kortspel/) – där spelar ni samtidigt utan turer. Ska barnen och resten av familjen vara med finns fler tips bland våra [familjespel](/familjespel/), och i vår stora guide [spel för två](/spel-for-tva/) hittar ni brädspel, kortspel och konsolspel för två.
 
 ## Vanliga frågor om 500 kortspel
 

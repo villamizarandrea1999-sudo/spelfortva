@@ -4,6 +4,7 @@ h1: Kortspel för tre: 10 roliga spel när ni är tre
 crumb: Kortspel för tre
 slug: kortspel-for-tre
 description: Kortspel för tre spelare: 10 klassiker som fungerar bra när ni är tre – från Kasino och Rummy till Kille, Plump och Hjärter. Med regler och tips.
+updated: 2026-12-29
 date: 2026-12-27
 category: bradspel
 ---
@@ -102,6 +103,16 @@ Kille är ett gammalt svenskt spel med en egen kortlek, killeleken. Alla får et
 
 **Byt spel under kvällen.** Ett långt spel som Canasta eller 500 och ett par snabba rundor Vändtia eller Kille gör kvällen omväxlande.
 
+## Så delar ni ut när ni är tre
+
+En vanlig kortlek har 52 kort, och 52 går inte jämnt upp i tre. Så här gör ni:
+
+- **Spel med talong är enkla.** I Rummy, 500 och Kasino delas bara en del av korten ut och resten läggs i en hög. Då spelar det ingen roll att leken inte går jämnt upp.
+- **Spel där alla kort delas ut.** Får man hela leken, som i Sjuan, får en spelare 18 kort och två får 17. Låt given gå runt efter varje giv, så att fördelen eller nackdelen sprids lika mellan er.
+- **Stickspel.** I stickspel som Hjärter måste alla ha lika många kort. Då tar man bort ett kort, ofta en tvåa, så att det blir 51 kort och 17 var. Vilket kort som tas bort varierar mellan regelböcker – bestäm det innan ni börjar.
+- **Dela ut ett kort i taget.** Med tre spelare är det lätt att tappa räkningen. Dela ut medsols, ett kort åt gången, och räkna korten innan ni tittar.
+- **Sitt så att alla når högen.** Lägg talong och slänghög mitt emellan er, inte framför en av er.
+
 ## Så väljer ni kortspel när ni är tre
 
 **Lugnt eller snabbt?** Kasino, Rummy och 500 är lugna spel där ni har tid att tänka. Vändtia och Sjuan går snabbare och passar när ni vill prata samtidigt.
@@ -127,7 +138,7 @@ Kasino, Rummy, 500, Chicago, Plump, Hjärter, Sjuan och Vändtia spelas alla med
 
 ### Kan man spela Canasta tre personer?
 
-Ja. Med tre spelare får ni 13 kort var och drar två kort per tur. Den som först tar slänghögen spelar ensam mot de andra två, och spelet går ofta till 7 500 poäng.
+Ja, Canasta har en egen variant för tre där alla spelar för sig själva tills någon tar slänghögen – då blir det en mot två. Varje spelare får 13 kort, och spelet går ofta till 7 500 poäng. Detaljerna finns i våra [Canasta regler](/canasta-kortspel/).
 
 ### Vilka kortspel för tre passar barn?
 

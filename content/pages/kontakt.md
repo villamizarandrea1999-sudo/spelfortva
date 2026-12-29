@@ -1,8 +1,8 @@
 ---
 title: Kontakt
-description: Kontakta Spel för två – tips, frågor, samarbeten och gästinlägg.
+description: Kontakta Spel för två med tips, frågor och förslag på samarbeten och gästinlägg. Vi sätter just nu upp vår kontaktkanal – välkommen tillbaka snart.
 date: 2026-11-14
-updated: 2026-12-28
+updated: 2026-12-29
 ---
 [[form]]
 Har du tips, frågor eller vill samarbeta? Skriv till oss här.

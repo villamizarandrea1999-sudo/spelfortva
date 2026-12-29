@@ -4,13 +4,14 @@ h1: Rummy kortspel: regler, poäng och tips
 crumb: Rummy kortspel
 slug: rummy-kortspel
 description: Rummy kortspel: så spelar du klassisk rummy steg för steg – utdelning, kombinationer, poäng och exempel. Fungerar för två och upp till sex spelare.
+updated: 2026-12-29
 date: 2026-12-27
 category: guider
 howto: Rummy kortspel – regler i korthet
 ---
-**Rummy** är grundspelet i en hel familj av kortspel där man samlar kombinationer – tretal, fyrtal och stegar. I det här rummy kortspel drar och slänger ni kort tills någon har lagt ut alla sina kort på bordet. Den som går ut får poäng för korten som motspelarna har kvar på handen. Allt ni behöver är en vanlig kortlek.
+**Rummy** är grundspelet som Gin rummy, Canasta och 500 bygger på – och det enklaste av dem att lära sig. I det här rummy kortspel handlar allt om att bli av med korten först: du samlar tretal, fyrtal och stegar och lägger ut dem, och den som går ut får poäng för korten som motspelarna har kvar. Allt ni behöver är en vanlig kortlek.
 
-Rummy har många släktingar, som Gin rummy, Canasta och 500. Här beskriver vi den klassiska grundversionen och säger tydligt var familjer brukar spela på olika sätt. Bestäm husreglerna innan ni börjar.
+Lär ni er Rummy först blir det lätt att gå vidare till släktingarna. Här beskriver vi den klassiska grundversionen, och där familjer spelar på olika sätt står det under husregler längre ner.
 
 | Rummy kortspel i korthet | |
 |---|---|
@@ -28,6 +29,28 @@ Målet i Rummy är att bli av med alla kort på handen genom att lägga ut dem i
 - **Stege:** tre eller fler kort i följd i samma färg, till exempel 4♠ 5♠ 6♠.
 
 Den som först blir av med sina kort går ut och får poäng för alla kort som motspelarna har kvar på handen. Ni spelar flera givar.
+
+<figure>
+<svg role="img" aria-labelledby="rummy-svg-titel rummy-svg-besk" viewBox="0 0 520 190" xmlns="http://www.w3.org/2000/svg" font-family="Georgia, serif">
+<title id="rummy-svg-titel">Exempel på giltiga kombinationer i Rummy</title>
+<desc id="rummy-svg-besk">Till vänster ett tretal: åtta i klöver, åtta i hjärter och åtta i spader. Till höger en stege: fyra, fem, sex och sju i spader.</desc>
+<rect width="520" height="190" rx="12" fill="#eef5ee"/>
+<g font-size="20" text-anchor="middle">
+<g><rect x="20" y="40" width="56" height="80" rx="6" fill="#fff" stroke="#333"/><text x="48" y="88">8♣</text></g>
+<g><rect x="84" y="40" width="56" height="80" rx="6" fill="#fff" stroke="#333"/><text x="112" y="88" fill="#c0392b">8♥</text></g>
+<g><rect x="148" y="40" width="56" height="80" rx="6" fill="#fff" stroke="#333"/><text x="176" y="88">8♠</text></g>
+<g><rect x="244" y="40" width="56" height="80" rx="6" fill="#fff" stroke="#333"/><text x="272" y="88">4♠</text></g>
+<g><rect x="308" y="40" width="56" height="80" rx="6" fill="#fff" stroke="#333"/><text x="336" y="88">5♠</text></g>
+<g><rect x="372" y="40" width="56" height="80" rx="6" fill="#fff" stroke="#333"/><text x="400" y="88">6♠</text></g>
+<g><rect x="436" y="40" width="56" height="80" rx="6" fill="#fff" stroke="#333"/><text x="464" y="88">7♠</text></g>
+</g>
+<g font-size="15" text-anchor="middle" fill="#222">
+<text x="112" y="150">Tretal: tre lika valörer</text>
+<text x="368" y="150">Stege: i följd, samma färg</text>
+</g>
+</svg>
+<figcaption>Ett tretal (tre åttor) och en stege (4–7 i spader). Båda får läggas ut på bordet.</figcaption>
+</figure>
 
 ## Rummy kortspel – regler i korthet
 
@@ -49,7 +72,7 @@ Given blandar och delar ut korten ett i taget medsols:
 | 3–4 | 7 |
 | 5–6 | 6 |
 
-Resten av leken läggs med baksidan upp mitt på bordet som talong. Det översta kortet vänds upp och läggs bredvid – det är början på slänghögen. Spelaren till vänster om given börjar, och given går vidare medsols inför nästa giv.
+Korten som blir över bildar talongen mitt på bordet. Given vänder upp ett av dem bredvid, och där börjar slänghögen. Först ut är den som sitter till vänster om given. Efter varje giv tar nästa spelare över utdelningen.
 
 ## Så går en runda till
 
@@ -65,7 +88,7 @@ Du får också **lägga till** kort på kombinationer som redan ligger på borde
 
 ### 3. Släng ett kort
 
-Turen slutar när du lägger ett kort från handen med bildsidan upp på slänghögen. Sedan är det nästa spelares tur.
+Varje tur avslutas med att du slänger ett kort öppet. I Rummy är det bara det översta kortet i slänghögen som nästa spelare kan ta – så det kortet du slänger är det enda du ger bort.
 
 ### Gå ut
 
@@ -105,6 +128,14 @@ Motspelaren har kvar K♣, 7♦, 4♠ och E♥ på handen. Det blir 10 + 7 + 4 +
 4. **Spara kort som passar på flera sätt.** Ett kort som både kan ingå i en stege och ett tretal ger dig större chans att få användning för det.
 5. **Satsa på rummy när det går.** Kan du gå ut på en enda tur får du ofta dubbla poäng – men det kräver tur och mod.
 
+## Vanliga misstag i Rummy
+
+- **Att slänga kortet man just tog.** Tar du det översta kortet från slänghögen får du inte slänga samma kort på samma tur. Bestäm dig innan du tar det.
+- **Att räkna dam–kung–ess som stege.** I grundversionen är esset lågt, så bara ess–2–3 räknas. Vill ni spela med högt ess – kom överens om det först.
+- **Att flytta kort på bordet.** Du får lägga till kort på kombinationer som redan ligger ute, men inte flytta kort mellan dem.
+- **Att vänta för länge.** Allt du har på handen när någon går ut blir poäng till den spelaren – även kort som bildar kombinationer. Att spara allt för att gå rummy lönar sig sällan.
+- **Att ge bort kort.** Ligger 5♥ 6♥ 7♥ på bordet ska du inte slänga 8♥ – nästa spelare kan ta det och lägga till.
+
 ## Varianter och husregler
 
 - **Esset högt eller lågt:** många låter esset vara både lågt (ess–2–3) och högt (dam–kung–ess), men inte båda samtidigt. Då räknas ett ess ofta som 11 eller 15 poäng på handen.
@@ -129,7 +160,7 @@ Fler spel för de yngsta hittar ni bland våra [sällskapsspel för barn](/salls
 
 Rummy fungerar bra för två. Ni får då 10 kort var, och eftersom ni bara är två är det lättare att räkna ut vad motspelaren samlar. Vill ni ha ett ännu mer taktiskt spel för två är Gin rummy nästa steg.
 
-Fler klassiker hittar ni i vår guide [kortspel för två](/kortspel-for-tva/). Vill ni ha något helt annat kan ni lära er det snabba [Stress](/stress-kortspel/), eller ta fram tärningarna och spela [tärningsspel](/tarningsspel/) som 10000 och Yatzy.
+Fler klassiker hittar ni i vår guide [kortspel för två](/kortspel-for-tva/), och blir ni en till finns tio förslag bland våra [kortspel för tre](/kortspel-for-tre/). Vill ni ha något helt annat kan ni lära er det snabba [Stress](/stress-kortspel/), eller ta fram tärningarna och spela [tärningsspel](/tarningsspel/) som 10000 och Yatzy.
 
 ## Vanliga frågor om Rummy
 
