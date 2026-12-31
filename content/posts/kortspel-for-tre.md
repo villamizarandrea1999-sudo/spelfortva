@@ -4,7 +4,7 @@ h1: Kortspel för tre: 10 roliga spel när ni är tre
 crumb: Kortspel för tre
 slug: kortspel-for-tre
 description: Kortspel för tre spelare: 10 klassiker som fungerar bra när ni är tre – från Kasino och Rummy till Kille, Plump och Hjärter. Med regler och tips.
-updated: 2026-12-29
+updated: 2026-12-31
 date: 2026-12-27
 category: bradspel
 image: 1764786076961-cf295d0600bc
@@ -51,7 +51,7 @@ I Rummy samlar ni tretal, fyrtal och stegar och lägger ut dem på bordet. Den s
 
 ### 4. Chicago
 
-Chicago kombinerar poker och stickspel. Först byter ni kort för att få bra pokerkombinationer, sedan spelar ni ut korten i stick – och den som tar sista sticket får poäng. Spelet fungerar för två men blir ännu mer spännande när fler tävlar om kombinationerna. Se [Chicago i vår guide](/kortspel-for-tva/#2-chicago-poangjakt-och-stick).
+Chicago kombinerar poker och stickspel. Först byter ni kort för att få bra pokerkombinationer, sedan spelar ni ut korten i stick – och den som tar sista sticket får poäng. Spelet fungerar för två men blir ännu mer spännande när fler tävlar om kombinationerna. Poängtabell och utrop finns i våra [Chicago regler](/chicago-kortspel/).
 
 **Spelare:** 2–6 · **Kortlek:** vanlig kortlek
 

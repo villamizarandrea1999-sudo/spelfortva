@@ -73,6 +73,8 @@ par: För par · guider: Guider · nyheter: Nyheter
 - /stress-kortspel/: stress kortspel, kortspel stress, stress regler. /500-kortspel/: 500 kortspel, kortspel 500, 500 regler.
 - /tarningsspel/: tärningsspel, tärningsspel 10000, populära tärningsspel, tärningsspel bluff (10000 section has its own anchor; a separate 10000 page later would cannibalize – expand the section instead).
 - /rummy-kortspel/: rummy kortspel. /kasino-kortspel/: kasino/casino kortspel. /canasta-kortspel/: canasta kortspel. /kille-kortspel/: kille kortspel (killelek, played with lives – never money).
+- /chicago-kortspel/: chicago kortspel, chicago regler, chicago poäng (/kortspel-for-tva/ keeps only a short Chicago summary).
+- /yatzy-regler/: yatzy regler, yatzy bonus, maxi yatzy, yatzy poäng, yatzy protokoll (/tarningsspel/ keeps a 3–4 sentence Yatzy summary; no separate Maxi Yatzy page).
 - /kortspel-for-tre/: kortspel för tre (list page linking to the rules pages).
 - /kortspel-for-tva/ keeps short game summaries that link on to the full rules pages – do not expand them into full rules (cannibalization).
 - /kortspel-for-tva-korsord/: kortspel för två korsord (crossword answers only – keep it clearly separate from /kortspel-for-tva/).
@@ -80,8 +82,15 @@ par: För par · guider: Guider · nyheter: Nyheter
 
 ## Article plan
 Done: /spel-for-tva/ (main guide) · /sallskapsspel-for-tva/ ("sällskapsspel för två", secondary "brädspel för två vuxna";
-must NOT reuse games from the main guide) · /co-op-spel-ps5/ (12 games) · /julklapp-spel-for-tva/ · /kortspel-for-tva/ (7 classics with rules + 6 modern card games) · /sallskapsspel-for-vuxna/ · /familjespel/ (6 Dec 2026) · /sallskapsspel-barn/ (13 Dec 2026) · /500-kortspel/ + /kortspel-for-tva-korsord/ (26 Dec 2026) · /tarningsspel/, /rummy-kortspel/, /kasino-kortspel/, /canasta-kortspel/, /kille-kortspel/, /kortspel-for-tre/ (27 Dec 2026) · /sallskapsspel-barn-6-ar/ (28 Dec 2026).
+must NOT reuse games from the main guide) · /co-op-spel-ps5/ (12 games) · /julklapp-spel-for-tva/ · /kortspel-for-tva/ (7 classics with rules + 6 modern card games) · /sallskapsspel-for-vuxna/ · /familjespel/ (6 Dec 2026) · /sallskapsspel-barn/ (13 Dec 2026) · /500-kortspel/ + /kortspel-for-tva-korsord/ (26 Dec 2026) · /tarningsspel/, /rummy-kortspel/, /kasino-kortspel/, /canasta-kortspel/, /kille-kortspel/, /kortspel-for-tre/ (27 Dec 2026) · /sallskapsspel-barn-6-ar/ (28 Dec 2026) · /chicago-kortspel/ + /yatzy-regler/ (31 Dec 2026).
 Full briefs for the next articles: `docs/briefs.md`.
+
+Rules-page backlog (Ahrefs, Sweden, Dec 2026 – check rules in several sources first):
+kalaha 4.1K / kalaha regler 1.8K · uno regler 3.5K · plump 3.2K · monopol regler 1.3K · skitgubbe regler 1.3K ·
+finns i sjön 1.2K · vändtia 1.2K · fia med knuff regler 1.1K · dam kortspel 400 (check intent – may mean the board game) ·
+tvåmanswhist 350 · patiens regler 350 · vändåtta 250 · harpan 250.
+Already summarized elsewhere (trim the summary to 3–4 sentences + link when the own page is made): Vändtia, Finns i sjön,
+Tvåmanswhist (/kortspel-for-tva/), Plump (/kortspel-for-tre/).
 
 Next, in priority order:
 1. /spel-for-tva-pa-distans/ | mobil

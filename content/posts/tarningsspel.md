@@ -4,7 +4,7 @@ h1: Tärningsspel: populära spel och regler steg för steg
 crumb: Tärningsspel
 slug: tarningsspel
 description: Populära tärningsspel med regler: 10000, Yatzy, bluffspel och fler. Så spelar ni steg för steg – med poängtabell och tips. Passar för två och fler.
-updated: 2026-12-29
+updated: 2026-12-31
 date: 2026-12-27
 category: guider
 image: 1570303345338-e1f0eddf4946
@@ -119,22 +119,7 @@ Med fem eller sex tärningar är det nästan alltid värt att slå. Med tre tär
 
 ## Yatzy – kort om reglerna
 
-Yatzy är Sveriges mest kända tärningsspel och spelas med fem tärningar och ett protokoll. På din tur får du slå upp till tre gånger. Första gången slår du alla fem, sedan väljer du själv vilka tärningar du vill slå om. Efter turen skriver du in resultatet på en rad i protokollet – och varje rad får bara användas en gång. Passar kastet ingenstans måste du skriva 0 på en rad.
-
-**Övre delen** är ettor, tvåor, treor, fyror, femmor och sexor. Där räknas bara tärningarna med rätt siffra – tre femmor på raden Femmor ger alltså 15. Får du minst 63 poäng i övre delen får du 50 poäng i bonus.
-
-**Nedre delen** ser ut så här i svensk Yatzy:
-
-| Rad | Poäng |
-|---|---|
-| Ett par, två par, tretal, fyrtal | Summan av tärningarna som ingår |
-| Liten stege (1–2–3–4–5) | 15 |
-| Stor stege (2–3–4–5–6) | 20 |
-| Kåk (tre lika + två lika) | Summan av alla tärningar |
-| Chans | Summan av alla tärningar |
-| Yatzy (fem lika) | 50 |
-
-Två par med sexor och femmor ger till exempel 6 + 6 + 5 + 5 = 22. Det högsta möjliga resultatet är 374 poäng. Den amerikanska varianten Yahtzee har delvis andra rader och poäng, så kolla vilket protokoll ni har.
+Yatzy är Sveriges mest kända tärningsspel. Ni slår fem tärningar upp till tre gånger per tur och fyller i ett protokoll med 15 rader, från ettor och sexor till kåk, stegar och fem lika. Det som gör spelet spännande är valet av rad, eftersom varje rad bara får användas en gång. Alla rader, bonusen och skillnaderna mot Maxi Yatzy går vi igenom i våra [Yatzy regler](/yatzy-regler/).
 
 ## Bluffspel med tärningar
 

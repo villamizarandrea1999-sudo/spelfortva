@@ -6,7 +6,7 @@ category: bradspel
 image: 1503482618211-c70b46ede8b0
 image_alt: Två personer spelar kort, den ena håller en hand med kort
 crumb: Kortspel för två
-updated: 2026-12-28
+updated: 2026-12-31
 ---
 Letar ni efter **kortspel för två**? Det bästa är att ni inte behöver köpa något alls: med en vanlig kortlek kan ni spela **Gin rummy**, **Chicago** och **Stress** redan i kväll. Vill ni ha något nytt finns det dessutom moderna kortspel som är gjorda just för två spelare – små lådor som får plats i fickan men räcker för hundratals partier.
 
@@ -37,6 +37,7 @@ I den här guiden har vi delat upp spelen i två delar: **nio klassiska kortspel
 Vill ni lära er ett klassiskt kortspel ordentligt? Här är alla våra regelsidor, med exempelrunda, poängtabell och vanliga husregler.
 
 - [Stress regler](/stress-kortspel/) – det snabbaste kortspelet för två, där ni spelar samtidigt.
+- [Chicago regler](/chicago-kortspel/) – pokerhänder och stick i samma spel, svensk favorit för 2–6 spelare.
 - [500 kortspel regler](/500-kortspel/) – svensk klassiker i rummy-familjen för 2–4 spelare.
 - [Rummy regler](/rummy-kortspel/) – samla kombinationer och bli först av med korten.
 - [Kasino regler](/kasino-kortspel/) – ta kort från bordet och samla poäng, bäst för två.
@@ -44,6 +45,7 @@ Vill ni lära er ett klassiskt kortspel ordentligt? Här är alla våra regelsid
 - [Kille regler](/kille-kortspel/) – byta och bluffa med killelek när ni är tre eller fler.
 - [Kortspel för tre](/kortspel-for-tre/) – tio kortspel som fungerar när ni är tre.
 - [Kortspel för två i korsordet](/kortspel-for-tva-korsord/) – lösningar sorterade efter antal bokstäver.
+- [Yatzy regler](/yatzy-regler/) – protokollet rad för rad, bonusen och Maxi Yatzy.
 - [Tärningsspel och regler för 10000](/tarningsspel/) – Yatzy, 10000, bluff och fler spel med tärningar.
 
 ## Klassiska kortspel för två med vanlig kortlek
@@ -71,17 +73,7 @@ Gin rummy är en variant av vanlig rummy, där man lägger ut kombinationerna p�
 
 Chicago är en svensk favorit som kombinerar två delar: först försöker ni bygga bra kombinationer på handen, sedan spelar ni om sticken. Det fungerar utmärkt för två, även om det också går att spela med fler.
 
-**Så spelar ni:**
-
-- Varje spelare får 5 kort.
-- Ni får byta kort tre gånger – slänga valfritt antal och dra lika många nya. Efter **första och andra** bytet får den som har bäst kombination på handen poäng.
-- Poängen för kombinationerna: par 1, två par 2, triss 3, stege 4, färg 5, kåk 6, fyrtal 7 och färgstege 8. En royal straight flush (färgstege från 10 till ess) ger 52 poäng och vinner direkt.
-- Efter tredje bytet spelas de fem korten ut i stick utan trumf, och man måste följa färg om man kan. Den som tar sista sticket får 5 poäng.
-- När sticken är spelade visar ni korten, och bäst kombination får poäng en gång till.
-- **Chicago** är det rop som gett spelet sitt namn: innan stickspelet börjar kan en spelare som har minst 15 poäng ropa "Chicago" och lova att ta alla fem stick. Lyckas det ger det 15 poäng – misslyckas det förlorar spelaren 15 poäng.
-- Den som först når 52 poäng vinner.
-
-Det finns många husregler för Chicago, till exempel att den som har 46 poäng eller mer inte längre får byta kort. Bestäm i förväg vilka regler ni använder.
+Varje spelare får fem kort och byter kort tre gånger för att få så bra pokerhand som möjligt – par, triss, stege eller färg. Bäst hand får poäng flera gånger per giv, och till sist spelas korten ut i stick, där bara det sista sticket ger poäng. Den som först når 52 poäng vinner. Byten, poängtabell och Chicago-utropet förklarar vi i våra [Chicago regler](/chicago-kortspel/).
 
 **Passar för:** Er som gillar att räkna poäng och vill ha både tur och taktik i samma spel.
 

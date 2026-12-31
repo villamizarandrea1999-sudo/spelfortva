@@ -4,6 +4,7 @@ h1: Sällskapsspel för barn 6 år: bästa spelen för en 6-åring
 crumb: Sällskapsspel för barn 6 år
 description: Roliga sällskapsspel för barn 6 år: brädspel, kortspel och spel som 6-åringar klarar själva – och som vuxna gärna spelar med. Spelare, ålder, speltid.
 date: 2026-12-28
+updated: 2026-12-31
 category: bradspel
 image: 1721930878634-41c6f5f0746f
 image_alt: Små barn spelar ett spel tillsammans
@@ -107,7 +108,7 @@ I förskoleklass börjar barnen jobba med siffror och bokstäver. Spel är ett b
 
 ### 11. Yatzy
 
-Yatzy är ett bra spel för att träna addition. Barnet slår fem tärningar, räknar ihop och väljer var poängen ska skrivas. Låt en vuxen sköta protokollet de första gångerna, och prata högt om varför ni väljer en viss rad. Reglerna finns bland våra [tärningsspel](/tarningsspel/).
+Yatzy är ett bra spel för att träna addition. Barnet slår fem tärningar, räknar ihop och väljer var poängen ska skrivas. Låt en vuxen sköta protokollet de första gångerna, och prata högt om varför ni väljer en viss rad. Protokollet rad för rad finns i våra [Yatzy regler](/yatzy-regler/), och fler spel med tärningar bland våra [tärningsspel](/tarningsspel/).
 
 **Spelare:** 1 eller fler · **Ålder:** ofta 6+ på lådan · **Speltid:** beror på antal spelare
 
